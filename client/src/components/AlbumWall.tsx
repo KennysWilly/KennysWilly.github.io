@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import type { Album } from "../../../shared/integrations";
 
-const TILE_COUNT = 20;
-const MAX_RECENT_COVERS = 48;
+const TILE_COUNT = 48;
+const MAX_RECENT_COVERS = 72;
 
 type RotationState = {
   visible: Album[];
