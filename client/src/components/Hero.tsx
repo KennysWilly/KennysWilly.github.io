@@ -5,7 +5,7 @@ import AlbumWall from "./AlbumWall";
 export function Navigation() {
   return <header className="site-header">
     <a href="#top" className="wordmark" aria-label="KennysWilly home">KENNYS<span>WILLY</span><i /></a>
-    <nav aria-label="Main navigation"><a href="#music">THE MUSIC</a><a href="#clips">THE SHORTS</a><a href="#markets">MARKETS</a><a href="#twitch">TWITCH</a><a href="#socials">SOCIALS</a></nav>
+    <nav aria-label="Main navigation"><a href="#twitch">THE LIVE</a><a href="#clips">THE SHORTS</a><a href="#forms">FORMS</a><a href="#music">THE MUSIC</a><a href="#markets">MARKET PULSE</a><a href="#socials">SOCIALS</a></nav>
     <a className="header-cta" href="https://www.twitch.tv/kennyswillyy" target="_blank" rel="noopener noreferrer"><Twitch size={16} /> FIND ME ON TWITCH <ArrowUpRight size={16} /></a>
   </header>;
 }
@@ -14,9 +14,9 @@ export default function Hero({ albums, paused, setPaused, connected }: { albums:
   return <section className="hero" aria-labelledby="hero-title">
     <AlbumWall albums={albums} paused={paused} />
     <div className="hero-content">
-      <div className="eyebrow"><span className="status-dot" /> MUSIC / HOOPS / LIVE</div>
+      <div className="eyebrow"><span className="status-dot" /> STREAMS / MUSIC / HOOPS</div>
       <h1 id="hero-title"><span className="hero-kenny">KENNYS</span><span className="hero-willy">WILLY</span><span className="hero-asterisk" aria-hidden="true">✳</span></h1>
-      <p>Music, hoops, and the live feed.</p>
+      <p>The live feed, music, and hoops.</p>
       <div className="hero-actions"><a className="brutal-button orange" href="https://www.twitch.tv/kennyswillyy" target="_blank" rel="noopener noreferrer"><Twitch size={20} /> WATCH LIVE <ArrowUpRight size={20} /></a><a className="brutal-button" href="#music">SEE WHAT'S PLAYING <ArrowDown size={19} /></a></div>
       <div className="hero-footnote"><Zap size={17} fill="currentColor" /> MUSIC ON. THUNDER UP.</div>
     </div>
@@ -26,5 +26,5 @@ export default function Hero({ albums, paused, setPaused, connected }: { albums:
 }
 
 export function Ticker() {
-  return <div className="ticker" aria-label="KennysWilly music, hoops and streams"><div>{Array.from({ length: 4 }, (_, i) => <span key={i}>KENNYSWILLY / MUSIC / HOOPS / STREAMS <b>✳</b> THUNDER UP <b>✳</b> </span>)}</div></div>;
+  return <div className="ticker" aria-label="KennysWilly streams, music and hoops"><div>{Array.from({ length: 4 }, (_, i) => <span key={i}>KENNYSWILLY / STREAMS / MUSIC / HOOPS <b>✳</b> THUNDER UP <b>✳</b> </span>)}</div></div>;
 }

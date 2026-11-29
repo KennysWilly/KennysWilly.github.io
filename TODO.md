@@ -1,8 +1,5 @@
 
 
-## Media and density update — user request, November 29, 2026
+## Live-first cleanup — user request, November 29, 2026
 
-- [x] NBA dock compression: preserve the full MVP ladder, power rankings, Thunder record, Shai stats, injury report, source links, timestamps, and fallback labeling while reducing panel height and dead space.
-- [x] Album-wall density: expand the rotating background pool to 48 visible slots with a larger recent-cover buffer and tighter responsive mosaic spacing.
-- [x] Short-form rail: replace the second YouTube/Twitch tab with a TikTok tab linking to https://www.tiktok.com/@kennyswilly9. The site explains that a generic TikTok profile cannot safely provide a specific-video player without a verified video URL instead of fabricating an embed.
-- [x] Twitch offline trailer: convert the supplied 30.3-second MOV to a web-safe H.264/AAC MP4 and play it with native controls whenever the public Twitch status confirms the channel is not live; preserve the live Twitch iframe when live.
+Completed the main-stage cleanup: empty viewer/follower metrics are gone, the public Twitch status remains the live tracker, and the offline trailer title is now a small caption over the player rather than a large overlay. The chronological top navigation now follows Live, Shorts, Forms, Music, Market Pulse, and Socials. The NBA dock now keeps the MVP ladder, Shai card, and compact Thunder record/conference/power-rank context while removing the injury panel and Week 6 board. Streaming is named first in the site’s leading music/hoops/stream copy.

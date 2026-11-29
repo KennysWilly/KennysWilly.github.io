@@ -36,7 +36,7 @@ export default function MusicSection({ data, loading, error, retry, activity, ac
   const activityDescription = spotifyActivity ? spotifyActivity.album : liveActivity ? [liveActivity.details, liveActivity.state].filter(Boolean).join(" · ") || "Active on Discord." : now ? now.album : activityError ? "Couldn't reach Discord right now. Try again in a minute." : "No current Discord activity.";
 
   return <section className="section music-section" id="music" aria-labelledby="music-title">
-    <div className="section-top"><div><div className="eyebrow">01 / MUSIC</div><h2 id="music-title">WHAT I'M PLAYING<span className="orange-text">.</span></h2></div><p>{topArtists}.<br />The names getting the most spins.</p></div>
+    <div className="section-top"><div><div className="eyebrow">04 / MUSIC</div><h2 id="music-title">WHAT I'M PLAYING<span className="orange-text">.</span></h2></div><p>{topArtists}.<br />The names getting the most spins.</p></div>
     <div className="music-layout">
       <StatsPanel />
       <aside className="listening-card activity-card retro-mp3-player" aria-label="Live Discord activity">
