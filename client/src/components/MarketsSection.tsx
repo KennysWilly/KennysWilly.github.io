@@ -1,5 +1,7 @@
 import { useMemo, useState } from "react";
 import { ArrowUpRight, BarChart3, ExternalLink, Globe2, Newspaper } from "lucide-react";
+import { useNBA } from "@/hooks/usePublicData";
+import NBASection from "@/components/NBASection";
 
 const symbols = [
   { id: "SPY", label: "S&P 500", tv: "AMEX:SPY" },
@@ -26,15 +28,16 @@ function chartUrl(symbol: string) {
 
 export default function MarketsSection() {
   const [selected, setSelected] = useState(symbols[0].id);
-  const [selectedView, setSelectedView] = useState<"markets" | "news">("markets");
+  const [selectedView, setSelectedView] = useState<"nba" | "news" | "markets">("nba");
+  const nba = useNBA();
   const active = useMemo(() => symbols.find(symbol => symbol.id === selected) ?? symbols[0], [selected]);
 
   return <section className="section markets-section" id="markets" aria-labelledby="markets-title">
     <div className="section-top"><div><div className="eyebrow"><BarChart3 size={15} /> 04 / THE MARKET</div><h2 id="markets-title">WATCH<br />THE TAPE<span className="orange-text">.</span></h2></div><p>The world outside of the stream</p></div>
     <div className="beyond-stream-dock" aria-labelledby="beyond-stream-title">
-      <div className="beyond-stream-heading"><div><span className="markets-kicker"><Globe2 size={14} /> TWO WINDOWS / ONE DOCK</span><h3 id="beyond-stream-title">BEYOND<br />THE STREAM<span className="orange-text">.</span></h3></div><p>Markets, headlines, and the signals moving around the feed.<br />Open the source when you want the full picture.</p></div>
-      <div className="beyond-stream-tabs" role="tablist" aria-label="Beyond the Stream views"><button role="tab" aria-selected={selectedView === "markets"} className={selectedView === "markets" ? "selected" : ""} onClick={() => setSelectedView("markets")}><strong>WATCH THE TAPE</strong><span>LIVE MARKETS</span></button><button role="tab" aria-selected={selectedView === "news"} className={selectedView === "news" ? "selected" : ""} onClick={() => setSelectedView("news")}><strong>BEYOND THE STREAM</strong><span>WORLD NEWS</span></button></div>
-      {selectedView === "markets" ? <div className="markets-panel beyond-stream-panel">
+      <div className="beyond-stream-heading"><div><span className="markets-kicker"><Globe2 size={14} /> THREE WINDOWS / ONE DOCK</span><h3 id="beyond-stream-title">BEYOND<br />THE STREAM<span className="orange-text">.</span></h3></div><p>NBA, world headlines, and the signals moving around the feed.<br />Open the source when you want the full picture.</p></div>
+      <div className="beyond-stream-tabs" role="tablist" aria-label="Beyond the Stream views"><button role="tab" aria-selected={selectedView === "nba"} className={selectedView === "nba" ? "selected" : ""} onClick={() => setSelectedView("nba")}><strong>THE NBA TAPE</strong><span>OKC / LEAGUE</span></button><button role="tab" aria-selected={selectedView === "news"} className={selectedView === "news" ? "selected" : ""} onClick={() => setSelectedView("news")}><strong>BEYOND THE STREAM</strong><span>WORLD NEWS</span></button><button role="tab" aria-selected={selectedView === "markets"} className={selectedView === "markets" ? "selected" : ""} onClick={() => setSelectedView("markets")}><strong>WATCH THE TAPE</strong><span>LIVE MARKETS</span></button></div>
+      {selectedView === "nba" ? <NBASection data={nba.data!} loading={nba.isLoading} error={nba.isError} retry={() => void nba.refetch()} /> : selectedView === "markets" ? <div className="markets-panel beyond-stream-panel">
         <div className="markets-header"><div><span className="markets-kicker">LIVE MARKET VIEW</span><h3>{active.label} <span>{active.id}</span></h3></div><a className="text-link" href={`https://www.tradingview.com/symbols/${active.tv.replace(":", "-")}/`} target="_blank" rel="noopener noreferrer">OPEN FULL CHART <ExternalLink size={15} /></a></div>
         <div className="market-tabs" role="tablist" aria-label="Market symbols">{symbols.map(symbol => <button key={symbol.id} role="tab" aria-selected={active.id === symbol.id} className={active.id === symbol.id ? "selected" : ""} onClick={() => setSelected(symbol.id)}><strong>{symbol.id}</strong><span>{symbol.label}</span></button>)}</div>
         <div className="market-chart-wrap"><iframe key={active.tv} title={`${active.label} live market chart`} src={chartUrl(active.tv)} loading="lazy" allow="fullscreen" /></div>

@@ -118,3 +118,18 @@ export interface TwitchStatusResponse {
   updatedAt: string;
   message?: string;
 }
+
+export interface NBAListEntry { rank: number; name: string; team: string; detail: string; }
+export interface NBAInjury { name: string; status: string; detail: string; comment: string; returnDate: string | null; }
+export interface NBAResponse {
+  status: IntegrationStatus;
+  updatedAt: string;
+  sourceUpdatedAt: string;
+  team: { name: string; abbreviation: string; record: string; standing: string; logo: string };
+  shai: { name: string; seasonStats: Array<{ label: string; value: string }>; lastGame: { opponent: string; result: string; date: string; stats: Array<{ label: string; value: string }> } };
+  injuries: NBAInjury[];
+  mvpLadder: NBAListEntry[];
+  powerRankings: NBAListEntry[];
+  sources: { team: string; shai: string; injuries: string; mvp: string; power: string };
+  message?: string;
+}

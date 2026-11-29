@@ -637,7 +637,7 @@ body { background:#0b0809 !important; }
 .stats-apple-note { margin-top:20px; padding:13px; border:1px dashed #8e3b49; background:linear-gradient(145deg,rgba(140,43,59,.2),rgba(10,5,8,.25)); }
 .stats-apple-note strong { display:block; color:#e7c4bf; font:700 8px/1.4 'Space Mono',monospace; letter-spacing:.06em; }
 .stats-apple-note p { margin:8px 0 12px; color:#bfa8a8; font:10px/1.5 'Space Mono',monospace; }
-/* Apple Music screensaver quilt: square, aligned, and deliberately free of the prior cut-out shapes. */
+/* Album-wall screensaver quilt: square, aligned, and deliberately free of the prior cut-out shapes. */
 .full-page-album-wall .album-mosaic { inset:-8% -4% !important; width:auto !important; height:116% !important; grid-template-columns:repeat(6,minmax(120px,1fr)) !important; grid-auto-rows:1fr; gap:8px !important; transform:none !important; filter:saturate(.72) contrast(1.2) brightness(.68) sepia(.08); animation:full-mosaic-drift 34s ease-in-out infinite alternate; }
 .full-page-album-wall .album-tile, .full-page-album-wall .album-tile:nth-child(5n+1), .full-page-album-wall .album-tile:nth-child(5n+2), .full-page-album-wall .album-tile:nth-child(5n+3), .full-page-album-wall .album-tile:nth-child(5n+4), .full-page-album-wall .album-tile:nth-child(5n) { clip-path:none !important; transform:none !important; border-radius:0 !important; }
 .full-page-album-wall .album-tile { border:1px solid rgba(159,49,66,.38); }

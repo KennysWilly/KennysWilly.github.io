@@ -30,7 +30,7 @@ export default function Home() {
     <AlbumWall albums={albums} paused={paused || reduced} interactive={false} className="full-page-album-wall" />
     <a href="#music" className="skip-link">Skip to music and playlists</a>
     <Navigation />
-    <main><Hero albums={albums} paused={paused || reduced} setPaused={setPaused} connected={Boolean(music.data?.albums.length)} /><Ticker /><TwitchSection /><Highlights /><StreamForms /><MarketsSection /><MusicSection data={music.data} loading={music.isLoading} error={music.isError} retry={() => void music.refetch()} activity={activity.data} activityLoading={activity.isLoading} activityError={activity.isError} retryActivity={() => void activity.refetch()} /><Socials /></main>
+    <main><Hero albums={albums} paused={paused || reduced} setPaused={setPaused} connected={Boolean(music.data?.albums.length)} /><Ticker /><TwitchSection /><Highlights /><StreamForms /><MusicSection data={music.data} loading={music.isLoading} error={music.isError} retry={() => void music.refetch()} activity={activity.data} activityLoading={activity.isLoading} activityError={activity.isError} retryActivity={() => void activity.refetch()} /><MarketsSection /><Socials /></main>
     <Footer />
   </div>;
 }

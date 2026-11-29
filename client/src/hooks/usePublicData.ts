@@ -1,5 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
-import type { ActivityResponse, MusicResponse, ClipsResponse, TwitchStatusResponse } from "../../../shared/integrations";
+import type { ActivityResponse, MusicResponse, ClipsResponse, TwitchStatusResponse, NBAResponse } from "../../../shared/integrations";
+import { NBA_FALLBACK, NBA_SOURCES, parseNbaInjuries, parseNbaShai, parseNbaTeam } from "@/data/nba";
 
 const isStaticBuild = import.meta.env.VITE_STATIC_BUILD === "true";
 const LANYARD_URLS = [
@@ -18,22 +19,31 @@ async function readPublicTwitchStatus(): Promise<TwitchStatusResponse> {
   if (!response.ok) throw new Error("The public Twitch status check is unavailable.");
   const uptime = (await response.text()).trim();
   const live = Boolean(uptime) && !/\boffline\b/i.test(uptime);
-  return {
-    status: "connected",
-    username: "kennyswillyy",
-    live,
-    viewerCount: null,
-    followerCount: null,
-    title: live ? "KennysWilly is live on Twitch." : "Twitch is offline.",
-    message: live ? `Live for ${uptime}.` : "Twitch is currently offline.",
-    startedAt: null,
-    updatedAt: new Date().toISOString(),
-  };
+  return { status: "connected", username: "kennyswillyy", live, viewerCount: null, followerCount: null, title: live ? "KennysWilly is live on Twitch." : "Twitch is offline.", message: live ? `Live for ${uptime}.` : "Twitch is currently offline.", startedAt: null, updatedAt: new Date().toISOString() };
 }
 
 async function readTwitchStatus(): Promise<TwitchStatusResponse> {
   if (!isStaticBuild) return readJson<TwitchStatusResponse>("/api/twitch");
   return readPublicTwitchStatus();
+}
+
+async function readNBA(): Promise<NBAResponse> {
+  const [team, shai, injuries] = await Promise.allSettled([
+    readJson<unknown>(NBA_SOURCES.team),
+    readJson<unknown>("https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4278073"),
+    readJson<unknown>(NBA_SOURCES.injuries),
+  ]);
+  const connected = [team, shai, injuries].filter(result => result.status === "fulfilled").length;
+  return {
+    ...NBA_FALLBACK,
+    status: connected === 3 ? "connected" : connected ? "error" : "disconnected",
+    updatedAt: new Date().toISOString(),
+    team: team.status === "fulfilled" ? parseNbaTeam(team.value) : NBA_FALLBACK.team,
+    shai: shai.status === "fulfilled" ? parseNbaShai(shai.value) : NBA_FALLBACK.shai,
+    injuries: injuries.status === "fulfilled" ? parseNbaInjuries(injuries.value) : NBA_FALLBACK.injuries,
+    sources: NBA_SOURCES,
+    message: connected === 3 ? "Public ESPN feeds connected. Weekly NBA.com lists remain source snapshots." : "One or more public feeds were unavailable; verified fallback values remain visible.",
+  };
 }
 
 function staticActivity(value: unknown): ActivityResponse {
@@ -42,51 +52,18 @@ function staticActivity(value: unknown): ActivityResponse {
   const user = data.discord_user && typeof data.discord_user === "object" ? data.discord_user : {};
   const spotify = data.spotify && typeof data.spotify === "object" ? data.spotify : null;
   const timestamps = spotify?.timestamps && typeof spotify.timestamps === "object" ? spotify.timestamps : {};
-  const spotifyPresence = spotify?.track_id && spotify?.song && spotify?.artist ? {
-    name: String(spotify.song),
-    artists: String(spotify.artist).split(/\s*[,;]\s*/).map(value => value.trim()).filter(Boolean),
-    album: String(spotify.album ?? ""),
-    image: typeof spotify.album_art_url === "string" ? spotify.album_art_url : "",
-    url: `https://open.spotify.com/track/${spotify.track_id}`,
-    startedAt: typeof timestamps.start === "number" ? timestamps.start : null,
-    endsAt: typeof timestamps.end === "number" ? timestamps.end : null,
-  } : null;
-  return {
-    status: body.success === true ? "connected" : "error",
-    username: String(user.global_name || user.username || "KennysWilly"),
-    discordStatus: String(data.discord_status || "offline"),
-    activities: [],
-    spotify: spotifyPresence,
-    listeningToSpotify: data.listening_to_spotify === true,
-    updatedAt: new Date().toISOString(),
-    ...(body.success === true ? {} : { message: "Discord activity is temporarily unavailable." }),
-  };
+  const spotifyPresence = spotify?.track_id && spotify?.song && spotify?.artist ? { name: String(spotify.song), artists: String(spotify.artist).split(/\s*[,;]\s*/).map(value => value.trim()).filter(Boolean), album: String(spotify.album ?? ""), image: typeof spotify.album_art_url === "string" ? spotify.album_art_url : "", url: `https://open.spotify.com/track/${spotify.track_id}`, startedAt: typeof timestamps.start === "number" ? timestamps.start : null, endsAt: typeof timestamps.end === "number" ? timestamps.end : null } : null;
+  return { status: body.success === true ? "connected" : "error", username: String(user.global_name || user.username || "KennysWilly"), discordStatus: String(data.discord_status || "offline"), activities: [], spotify: spotifyPresence, listeningToSpotify: data.listening_to_spotify === true, updatedAt: new Date().toISOString(), ...(body.success === true ? {} : { message: "Discord activity is temporarily unavailable." }) };
 }
 
 async function readStaticActivity(): Promise<ActivityResponse> {
   let lastError: unknown;
-  for (const url of LANYARD_URLS) {
-    try {
-      return staticActivity(await readJson<unknown>(url));
-    } catch (error) {
-      lastError = error;
-    }
-  }
+  for (const url of LANYARD_URLS) { try { return staticActivity(await readJson<unknown>(url)); } catch (error) { lastError = error; } }
   throw lastError ?? new Error("The Lanyard activity feed is unavailable.");
 }
 
-export function useMusic() {
-  return useQuery({ queryKey: ["music"], queryFn: () => readJson<MusicResponse>("/api/music"), refetchInterval: 30000, staleTime: 20000, retry: 1, enabled: !isStaticBuild });
-}
-
-export function useActivity() {
-  return useQuery({ queryKey: ["activity"], queryFn: () => isStaticBuild ? readStaticActivity() : readJson<ActivityResponse>("/api/activity"), refetchInterval: 5000, staleTime: 4000, retry: 1 });
-}
-
-export function useClips(platform: "youtube" | "twitch") {
-  return useQuery({ queryKey: ["clips", platform], queryFn: () => readJson<ClipsResponse>(`/api/clips?platform=${platform}`), staleTime: 300000, retry: 1, enabled: !isStaticBuild });
-}
-
-export function useTwitchStatus() {
-  return useQuery({ queryKey: ["twitch-status"], queryFn: readTwitchStatus, refetchInterval: 15000, staleTime: 12000, retry: 1 });
-}
+export function useMusic() { return useQuery({ queryKey: ["music"], queryFn: () => readJson<MusicResponse>("/api/music"), refetchInterval: 30000, staleTime: 20000, retry: 1, enabled: !isStaticBuild }); }
+export function useActivity() { return useQuery({ queryKey: ["activity"], queryFn: () => isStaticBuild ? readStaticActivity() : readJson<ActivityResponse>("/api/activity"), refetchInterval: 5000, staleTime: 4000, retry: 1 }); }
+export function useClips(platform: "youtube" | "twitch") { return useQuery({ queryKey: ["clips", platform], queryFn: () => readJson<ClipsResponse>(`/api/clips?platform=${platform}`), staleTime: 300000, retry: 1, enabled: !isStaticBuild }); }
+export function useTwitchStatus() { return useQuery({ queryKey: ["twitch-status"], queryFn: readTwitchStatus, refetchInterval: 15000, staleTime: 12000, retry: 1 }); }
+export function useNBA() { return useQuery({ queryKey: ["nba"], queryFn: readNBA, initialData: NBA_FALLBACK, refetchInterval: 60000, staleTime: 45000, retry: 1 }); }

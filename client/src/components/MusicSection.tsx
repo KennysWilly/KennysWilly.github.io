@@ -18,11 +18,10 @@ function StatsPanel() {
   const spotifyProfile = "https://stats.fm/kw8640173";
   return <div className="stats-panel">
     <div className="card-overline"><span>COMBINED LISTENING / VERIFIED SOURCES</span><a href={spotifyProfile} target="_blank" rel="noopener noreferrer">OPEN STATS.FM <ArrowUpRight size={14} /></a></div>
-    <div className="stats-provider-strip"><span>SPOTIFY / STATS.FM</span><span>APPLE MUSIC / NOT CONNECTED</span></div>
+    <div className="stats-provider-strip"><span>SPOTIFY / STATS.FM</span><span>PUBLIC SNAPSHOT</span></div>
     <div className="stats-window-note">BIG NIG KENNY / PUBLIC SNAPSHOT / PAST 4 WEEKS</div>
     <div className="stats-metrics"><div><strong>{spotifyStats.streams}</strong><span>STREAMS</span></div><div><strong>{spotifyStats.minutes}</strong><span>MINUTES</span></div><div><strong>{spotifyStats.tracks}</strong><span>TRACKS</span></div><div><strong>{spotifyStats.artists}</strong><span>ARTISTS</span></div><div><strong>{spotifyStats.albums}</strong><span>ALBUMS</span></div><div><strong>{spotifyStats.hours}</strong><span>HOURS</span></div></div>
     <div className="stats-lists"><div><span className="stats-list-label">TOP TRACKS</span>{spotifyStats.topTracks.map((item, index) => <p key={item}><b>0{index + 1}</b>{item}</p>)}</div><div><span className="stats-list-label">TOP ARTISTS</span>{spotifyStats.topArtists.map((item, index) => <p key={item}><b>0{index + 1}</b>{item}</p>)}</div><div><span className="stats-list-label">TOP ALBUMS</span>{spotifyStats.topAlbums.map((item, index) => <p key={item}><b>0{index + 1}</b>{item}</p>)}</div><div><span className="stats-list-label">TOP GENRES</span>{spotifyStats.genres.map((item, index) => <p key={item}><b>0{index + 1}</b>{item}</p>)}</div></div>
-    <div className="stats-apple-note"><strong>APPLE MUSIC VALUES WILL JOIN THIS VIEW AFTER AUTHORIZATION.</strong><p>Personal Apple Music history requires a Music User Token. No Apple Music numbers are merged into the Spotify snapshot until that connection exists.</p><a className="text-link" href="https://developer.apple.com/documentation/applemusicapi/get-v1-me-recent-played-tracks" target="_blank" rel="noopener noreferrer">SEE THE AUTH REQUIREMENT <ArrowUpRight size={16} /></a></div>
   </div>;
 }
 
@@ -47,6 +46,6 @@ export default function MusicSection({ data, loading, error, retry, activity, ac
         {spotifyActivity ? <a href={spotifyActivity.url} target="_blank" rel="noopener noreferrer" className="text-link">LISTEN ON SPOTIFY <ArrowUpRight size={16} /></a> : liveActivity?.url ? <a href={liveActivity.url} target="_blank" rel="noopener noreferrer" className="text-link">OPEN ACTIVITY <ArrowUpRight size={16} /></a> : now ? <><div className="track-progress"><span style={{ width: `${Math.min(100, (now.progressMs / Math.max(1, now.durationMs)) * 100)}%` }} /></div><a href={now.url} target="_blank" rel="noopener noreferrer" className="text-link">LISTEN ON SPOTIFY <ArrowUpRight size={16} /></a></> : activityError ? <button className="text-link" onClick={retryActivity}>TRY AGAIN <ArrowRight size={16} /></button> : <div className="connection-note"><span />{activityLoading ? "CHECKING LANYARD" : "NOTHING LIVE RIGHT NOW"}</div>}
       </aside>
     </div>
-    <p className="source-note">{data?.albums.length ? "Wallpaper artwork syncs from my Spotify collection." : "Wallpaper: a snapshot of actual songs in my public playlists. Full library sync needs Spotify authorization."}</p>
+    <p className="source-note">{data?.albums.length ? "Wallpaper artwork syncs from my Spotify collection." : "Wallpaper: a snapshot of actual songs in my public playlists. Private-library data is intentionally not shown here."}</p>
   </section>;
 }

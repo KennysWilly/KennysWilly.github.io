@@ -12,3 +12,10 @@ Replace the original neo-brutalist and acid/Memphis treatments with **dark refle
 - [x] Clips: playable YouTube showcase uses verified public view counts and truthful channel/provider states. Twitch/provider-wide live rankings await credentials; no rankings, views or clips are invented.
 - [x] Repository reference: supplied GitHub repo inspected and confirmed empty; no existing work overwritten. Safe integration setup documented in docs/INTEGRATIONS.md.
 - [x] Delivery: working Preview, correct route manifest and SEO metadata, type/build checks, and a saved Manus checkpoint plus a source copy in the supplied GitHub repository. Publishing is separate and user-controlled.
+
+## NBA-first dock update — user request, November 28, 2026
+
+- [x] Music and authorization cleanup: Apple Music panel and authorization language removed; the site keeps truthful public Spotify/stats.fm and live-activity states, does not ask visitors to connect accounts, and renders Music above Beyond the Stream.
+- [x] Beyond the Stream order and scope: the dock is NBA first, World and international news second, and stock information third; no unrelated news was added.
+- [x] NBA tracker: source-linked weekly MVP Ladder and power-ranking snapshot, refreshing ESPN Thunder record/Shai season data/injuries, and clearly labeled dated fallbacks are implemented. Latest-game values remain explicitly linked to ESPN and are not presented as a fabricated live box score.
+- [x] Visual direction: dark oxblood/charcoal anthropomorphic neo-brutalism, gradients, skeuomorphic controls, static-compatible client fetching, and a large decorative alligator placement are implemented.
