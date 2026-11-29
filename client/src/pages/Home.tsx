@@ -5,6 +5,7 @@ import Highlights from "@/components/Highlights";
 import MarketsSection from "@/components/MarketsSection";
 import { Footer, Socials, StreamForms, TwitchSection } from "@/components/AboutSocial";
 import AlbumWall, { useReducedMotion } from "@/components/AlbumWall";
+import ActiveFeedDock from "@/components/ActiveFeedDock";
 import { useActivity, useMusic } from "@/hooks/usePublicData";
 import snapshot from "@/data/spotify-snapshot.json";
 
@@ -31,6 +32,7 @@ export default function Home() {
     <a href="#music" className="skip-link">Skip to music and playlists</a>
     <Navigation />
     <main><Hero albums={albums} paused={paused || reduced} setPaused={setPaused} connected={Boolean(music.data?.albums.length)} /><Ticker /><TwitchSection /><Highlights /><StreamForms /><MusicSection data={music.data} loading={music.isLoading} error={music.isError} retry={() => void music.refetch()} activity={activity.data} activityLoading={activity.isLoading} activityError={activity.isError} retryActivity={() => void activity.refetch()} /><MarketsSection /><Socials /></main>
+    <ActiveFeedDock />
     <Footer />
   </div>;
 }
