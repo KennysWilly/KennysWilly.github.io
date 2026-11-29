@@ -1,1 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" role="img" aria-labelledby="title desc"><title id="title">Oxblood alligator illustration</title><desc id="desc">A stylized dark alligator with an angular neo-brutalist silhouette.</desc><defs><linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b33b49"/><stop offset=".55" stop-color="#791f2d"/><stop offset="1" stop-color="#32151c"/></linearGradient></defs><path d="M53 217c14-42 52-72 110-84 19-38 59-64 112-70 50-7 95 6 124 30 31-4 66 2 99 20 40 22 73 25 124 18l-23 25c-10 12-25 20-42 22l25 15-54 6-24 43-35-5-30-34c-29 13-67 22-108 24-32 2-55 15-75 39l-46-10-20-28-38 15-54-9 18-19-63-10z" fill="url(#skin)" stroke="#d8d4cf" stroke-width="7" stroke-linejoin="round"/><path d="M136 163c34-17 75-22 113-19M394 120c31 6 53 18 77 37M457 210c-19-28-48-43-81-48" fill="none" stroke="#d8d4cf" stroke-opacity=".55" stroke-width="8"/><path d="M177 135l18-30 25 25M258 111l20-35 24 37M336 113l26-24 16 39" fill="#8f2633" stroke="#d8d4cf" stroke-width="6"/><circle cx="475" cy="132" r="13" fill="#fff5f0"/><circle cx="480" cy="132" r="5" fill="#0a0a0b"/><path d="M520 176l62 3-35 18M547 150l76 4-42 21" fill="none" stroke="#0a0a0b" stroke-width="7" stroke-linecap="square"/><path d="M84 232l55 11M199 250l34 8M365 249l38 5" stroke="#d8d4cf" stroke-width="7"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+  <title id="title">Prehistoric alligator illustration</title>
+  <desc id="desc">A massive armored prehistoric alligator with a broad skull, open tooth-filled jaw, ridged back, claws, and a long heavy tail.</desc>
+  <defs>
+    <linearGradient id="hide" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c45260"/>
+      <stop offset=".28" stop-color="#8f2638"/>
+      <stop offset=".7" stop-color="#4b1825"/>
+      <stop offset="1" stop-color="#160b10"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b9656d"/>
+      <stop offset="1" stop-color="#55202b"/>
+    </linearGradient>
+    <linearGradient id="bone" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f0d8cb"/>
+      <stop offset="1" stop-color="#9b6468"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-25%" width="140%" height="160%">
+      <feDropShadow dx="12" dy="15" stdDeviation="0" flood-color="#080607"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)" stroke="#0a0709" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- tail and armored body -->
+    <path fill="url(#hide)" d="M80 265C151 220 204 181 288 157c86-25 167-39 253-31 104 9 176 46 249 59 65 12 122 3 170-30l-20 42c-33 38-88 60-156 63-87 4-148-22-220-20-82 2-151 40-234 58-92 20-188 8-250-17Z"/>
+    <!-- back plates -->
+    <path fill="#6f202f" d="M183 194l19-67 37 43 16-79 43 65 25-80 38 70 38-66 28 76 46-47 13 77"/>
+    <path fill="none" stroke="#d58a8d" stroke-width="6" opacity=".65" d="M178 219c107-50 190-59 287-53 104 7 161 42 234 51"/>
+    <!-- belly armor -->
+    <path fill="url(#belly)" d="M170 274c70-20 137-36 214-39 85-3 151 12 219 20 44 5 91 4 128-8-33 28-93 42-153 40-83-2-134-25-211-17-78 8-139 31-197 26Z"/>
+    <path fill="none" stroke="#edafb0" stroke-width="5" opacity=".55" d="M224 265l18 17m25-26 18 20m28-27 17 20m31-26 16 19m35-23 14 18m39-17 12 18m39-12 10 17m42-12 7 15"/>
+    <!-- massive skull -->
+    <path fill="url(#hide)" d="M484 131c22-39 61-63 114-67 58-5 116 13 157 46 31 25 54 54 103 66l-21 36c-34 18-75 19-115 8l-29 39-64-12-37-37-66-8-42-31Z"/>
+    <path fill="#32131c" d="M553 180c70-12 134-7 203 11 25 7 49 8 79 2l-19 22c-54 21-106 8-159-4l-84-8Z"/>
+    <!-- upper teeth -->
+    <path fill="url(#bone)" d="M555 188l15 37 13-38 17 42 15-40 18 45 16-42 20 44 17-39 21 35 18-29 24 24 18-17 28 9-22 20c-54 11-119-5-178-8l-59 8Z"/>
+    <!-- lower jaw -->
+    <path fill="url(#hide)" d="M542 221c77 12 155 32 239 8 31-9 59-9 88 0l-31 36c-78 45-175 35-257 8l-73-23Z"/>
+    <path fill="#281017" d="M567 236c72 16 150 25 233 3-53 28-128 28-202 8Z"/>
+    <!-- lower teeth -->
+    <path fill="url(#bone)" d="M581 246l17 26 14-23 18 30 15-27 20 29 15-29 20 24 18-27 19 19 23-20 21 11-17 20c-57 19-115 4-173-6Z"/>
+    <!-- eye ridge and eye -->
+    <path fill="#5d1c29" d="M583 112c32-25 73-29 109-13l-20 33-47 9Z"/>
+    <path fill="#f0d8cb" d="M610 117c11-12 27-15 41-6-6 18-23 25-39 16Z"/>
+    <circle fill="#0a0709" stroke="#d58a8d" stroke-width="4" cx="631" cy="119" r="7"/>
+    <!-- nostrils and face scars -->
+    <ellipse fill="#0a0709" stroke="none" cx="738" cy="145" rx="12" ry="7"/>
+    <ellipse fill="#0a0709" stroke="none" cx="773" cy="153" rx="10" ry="6"/>
+    <path fill="none" stroke="#e2a0a4" stroke-width="5" opacity=".65" d="M667 144l31 21m-18-33 37 25m-2-34 37 26"/>
+    <!-- legs and claws -->
+    <path fill="url(#hide)" d="M300 253l54-7 12 62-20 43-38 3 7-45-30 15-41-4 35-28Z"/>
+    <path fill="url(#hide)" d="M432 239l52-4 9 70-18 40-37-1 8-42-33 11-36-14 34-21Z"/>
+    <path fill="url(#hide)" d="M685 247l48-10 31 59-5 40-35-5-7-34-25 19-33-12 24-24Z"/>
+    <path fill="none" stroke="url(#bone)" stroke-width="9" d="M280 351l-28 17m45-17-19 25m64-22-12 24m103-5-23 18m46-21-12 24m253-16-27 21m54-24-10 25"/>
+    <!-- dorsal scars and fossil marks -->
+    <path fill="none" stroke="#efb3b4" stroke-width="5" opacity=".5" d="M222 224l35-11m42-13 39-10m49-8 38-3m51 3 35 9m52 15 31 8"/>
+  </g>
+</svg>
