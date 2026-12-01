@@ -1,0 +1,95 @@
+import { useCallback, useEffect, useMemo, useState } from "react";
+import type { Album } from "../../../shared/integrations";
+import type { WallMedia } from "@/data/media-wall";
+
+const TILE_COUNT = 64;
+const MAX_RECENT = 96;
+
+type MediaItem = (Album & { kind: "album" }) | WallMedia;
+type RotationState = { visible: MediaItem[]; recent: string[] };
+
+function shuffled<T>(items: T[]) { return [...items].sort(() => Math.random() - 0.5); }
+function unique(items: MediaItem[]) {
+  const seen = new Set<string>();
+  return items.filter(item => {
+    const key = item.kind === "album" ? `album:${item.image}` : item.id;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+function createRotation(source: MediaItem[]): RotationState {
+  const visible = shuffled(source).slice(0, TILE_COUNT);
+  return { visible, recent: visible.map(item => item.kind === "album" ? item.image : item.id) };
+}
+function keyOf(item: MediaItem) { return item.kind === "album" ? item.image : item.id; }
+
+export function useReducedMotion() {
+  const [reduced, setReduced] = useState(() => typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  useEffect(() => {
+    const query = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const update = () => setReduced(query.matches);
+    query.addEventListener("change", update);
+    return () => query.removeEventListener("change", update);
+  }, []);
+  return reduced;
+}
+
+function Tile({ item, index, paused, rotate, interactive }: { item?: MediaItem; index: number; paused: boolean; rotate: (index: number) => void; interactive: boolean }) {
+  useEffect(() => {
+    if (paused) return;
+    let timer: ReturnType<typeof setTimeout>;
+    let active = true;
+    const change = () => {
+      if (!active) return;
+      rotate(index);
+      timer = setTimeout(change, 10000 + Math.random() * 28000);
+    };
+    timer = setTimeout(change, 6500 + Math.random() * 23000);
+    return () => { active = false; clearTimeout(timer); };
+  }, [paused, index, rotate]);
+
+  if (!item) return null;
+  const content = item.kind === "album" ? (
+    <img src={interactive ? item.image : item.alternateImage ?? item.image} alt="" loading={index < 16 ? "eager" : "lazy"} />
+  ) : (
+    <div className={`title-card title-card-${item.palette}`}>
+      <span className="title-card-mark">{item.kind === "show" ? "TV" : "FILM"}</span>
+      <strong>{item.title}</strong>
+      <small>{item.subtitle}</small>
+      <i aria-hidden="true" />
+    </div>
+  );
+  const className = `media-tile media-tile-${item.kind}`;
+  if (!interactive) return <div className={className} aria-hidden="true">{content}</div>;
+  const href = item.kind === "album" ? item.url : item.href;
+  return <a className={className} href={href} target="_blank" rel="noopener noreferrer" aria-hidden="true" tabIndex={-1}>{content}</a>;
+}
+
+export default function MediaWall({ albums, media, paused, interactive = false, className = "" }: { albums: Album[]; media: WallMedia[]; paused: boolean; interactive?: boolean; className?: string }) {
+  const source = useMemo(() => unique([
+    ...albums.map(album => ({ ...album, kind: "album" as const })),
+    ...media,
+  ]), [albums, media]);
+  const [rotation, setRotation] = useState<RotationState>(() => createRotation(source));
+  useEffect(() => setRotation(createRotation(source)), [source]);
+  const rotate = useCallback((index: number) => {
+    setRotation(current => {
+      const outgoing = current.visible[index];
+      if (!outgoing || source.length <= 1) return current;
+      const visible = new Set(current.visible.map(keyOf));
+      const recent = new Set(current.recent);
+      let candidates = source.filter(item => !visible.has(keyOf(item)) && !recent.has(keyOf(item)));
+      if (!candidates.length) candidates = source.filter(item => !visible.has(keyOf(item)));
+      const incoming = shuffled(candidates)[0];
+      if (!incoming || keyOf(incoming) === keyOf(outgoing)) return current;
+      return { visible: current.visible.map((item, slot) => slot === index ? incoming : item), recent: [...current.recent.filter(key => key !== keyOf(incoming)), keyOf(outgoing)].slice(-MAX_RECENT) };
+    });
+  }, [source]);
+  return <div className={`media-wall ${className}`} aria-hidden="true">
+    <div className="media-mosaic">{Array.from({ length: TILE_COUNT }, (_, index) => <Tile key={index} index={index} item={rotation.visible[index]} paused={paused} rotate={rotate} interactive={interactive} />)}</div>
+    <div className="wall-illustration wall-illustration-one" />
+    <div className="wall-illustration wall-illustration-two" />
+    <div className="wall-grain" />
+  </div>;
+}
