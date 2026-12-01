@@ -5,7 +5,10 @@ export type WallMedia = {
   subtitle: string;
   href: string;
   palette: string;
+  image?: string;
 };
+
+import { mediaWallArt } from "@/data/media-wall-art";
 
 const letterboxd = "https://letterboxd.com/kennyswilly/films/";
 
@@ -29,6 +32,7 @@ export const mediaWallItems: WallMedia[] = [
   subtitle: `LETTERBOXD / ${subtitle}`,
   href: letterboxd,
   palette: ["ember", "plum", "ink", "clay", "violet"][index % 5],
+  image: mediaWallArt[title],
 }));
 
 const shows = [
@@ -43,6 +47,7 @@ export const showWallItems: WallMedia[] = shows.map((title, index) => ({
   subtitle: `ALTERNATE TITLE CARD / ${String(index + 1).padStart(2, "0")}`,
   href: `https://www.google.com/search?q=${encodeURIComponent(title + " TV show")}`,
   palette: ["lime", "rust", "blue", "gold", "pink"][index % 5],
+  image: mediaWallArt[title === "Atlanta" ? "Atlanta (TV series)" : title === "Fresh Prince Of Bel Air" ? "The Fresh Prince of Bel-Air" : title === "Boondocks" ? "The Boondocks (TV series)" : title],
 }));
 
 export const titleCardWallItems = [...showWallItems, ...mediaWallItems];

@@ -54,6 +54,7 @@ function Tile({ item, index, paused, rotate, interactive }: { item?: MediaItem; 
     <img src={interactive ? item.image : item.alternateImage ?? item.image} alt="" loading={index < 16 ? "eager" : "lazy"} />
   ) : (
     <div className={`title-card title-card-${item.palette}`}>
+      {item.image && <img className="title-card-art" src={item.image} alt="" loading={index < 16 ? "eager" : "lazy"} />}
       <span className="title-card-mark">{item.kind === "show" ? "TV" : "FILM"}</span>
       <strong>{item.title}</strong>
       <small>{item.subtitle}</small>
@@ -87,7 +88,10 @@ export default function MediaWall({ albums, media, paused, interactive = false, 
     });
   }, [source]);
   return <div className={`media-wall ${className}`} aria-hidden="true">
-    <div className="media-mosaic">{Array.from({ length: TILE_COUNT }, (_, index) => <Tile key={index} index={index} item={rotation.visible[index]} paused={paused} rotate={rotate} interactive={interactive} />)}</div>
+    <div className="media-mosaic">{Array.from({ length: TILE_COUNT }, (_, index) => {
+      const item = rotation.visible[index];
+      return <Tile key={`${index}-${item ? keyOf(item) : "empty"}`} index={index} item={item} paused={paused} rotate={rotate} interactive={interactive} />;
+    })}</div>
     <div className="wall-illustration wall-illustration-one" />
     <div className="wall-illustration wall-illustration-two" />
     <div className="wall-grain" />

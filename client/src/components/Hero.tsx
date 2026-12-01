@@ -4,7 +4,7 @@ export function Navigation() {
   return <header className="site-header">
     <div className="masthead-copy">
       <a href="#top" className="wordmark" aria-label="KennysWilly home">KENNYS<span>WILLY</span><i /></a>
-      <p className="masthead-slogan">THE FEED IS THE BRAND. PULL UP.</p>
+      <p className="masthead-slogan">THE FEED IS THE BRAND. PULL UP. TAKE A LOOK AT THE MIND BEHIND THE MAN.</p>
     </div>
     <div className="masthead-actions">
       <nav aria-label="Main navigation"><a href="#twitch">THE LIVE</a><a href="#clips">THE SHORTS</a><a href="#forms">FORMS</a><a href="#music">THE MUSIC</a><a href="#markets">MARKET PULSE</a><a href="#socials">SOCIALS</a></nav>
