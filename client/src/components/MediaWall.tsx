@@ -4,6 +4,7 @@ import type { WallMedia } from "@/data/media-wall";
 
 const TILE_COUNT = 64;
 const MAX_RECENT = 96;
+const MINIMUM_VISIBLE = { album: 8, movie: 8, show: 3 } as const;
 
 type MediaItem = (Album & { kind: "album" }) | WallMedia;
 type RotationState = { visible: MediaItem[]; recent: string[] };
@@ -19,10 +20,18 @@ function unique(items: MediaItem[]) {
   });
 }
 function createRotation(source: MediaItem[]): RotationState {
-  const visible = shuffled(source).slice(0, TILE_COUNT);
+  const albums = shuffled(source.filter(item => item.kind === "album"));
+  const movies = shuffled(source.filter(item => item.kind === "movie"));
+  const shows = shuffled(source.filter(item => item.kind === "show"));
+  const guaranteed = [...albums.slice(0, MINIMUM_VISIBLE.album), ...movies.slice(0, MINIMUM_VISIBLE.movie), ...shows.slice(0, MINIMUM_VISIBLE.show)];
+  const remaining = shuffled(source.filter(item => !guaranteed.some(selected => keyOf(selected) === keyOf(item))));
+  const visible = [...guaranteed, ...remaining].slice(0, TILE_COUNT);
   return { visible, recent: visible.map(item => item.kind === "album" ? item.image : item.id) };
 }
 function keyOf(item: MediaItem) { return item.kind === "album" ? item.image : item.id; }
+function countKinds(items: MediaItem[]) {
+  return items.reduce((counts, item) => ({ ...counts, [item.kind]: counts[item.kind] + 1 }), { album: 0, movie: 0, show: 0 });
+}
 
 export function useReducedMotion() {
   const [reduced, setReduced] = useState(() => typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
@@ -81,6 +90,11 @@ export default function MediaWall({ albums, media, paused, interactive = false, 
       const visible = new Set(current.visible.map(keyOf));
       const recent = new Set(current.recent);
       let candidates = source.filter(item => !visible.has(keyOf(item)) && !recent.has(keyOf(item)));
+      const counts = countKinds(current.visible);
+      const outgoingKind = outgoing.kind;
+      const afterOutgoing = { ...counts, [outgoingKind]: counts[outgoingKind] - 1 };
+      const neededKind = (Object.keys(MINIMUM_VISIBLE) as Array<keyof typeof MINIMUM_VISIBLE>).find(kind => afterOutgoing[kind] < MINIMUM_VISIBLE[kind]);
+      if (neededKind) candidates = candidates.filter(item => item.kind === neededKind);
       if (!candidates.length) candidates = source.filter(item => !visible.has(keyOf(item)));
       const incoming = shuffled(candidates)[0];
       if (!incoming || keyOf(incoming) === keyOf(outgoing)) return current;

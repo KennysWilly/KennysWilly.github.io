@@ -1,4 +1,4 @@
 
-## Unified media field and masthead redesign — user request, November 30, 2026
+## Balanced media field and dock cleanup — user request, December 1, 2026
 
-Implemented the requested redesign: removed the MY ROTATION sticker; replaced the album-only wallpaper with a continuous animated field mixing Spotify artwork, Letterboxd watched-film title cards, and alternative illustrated title cards for Atlanta, How I Met Your Mother, Fresh Prince Of Bel Air, A Different World, Boondocks, Samurai Champloo, The Wire, The Sopranos, and Regular Show; removed the split hero treatment; made the masthead the only solid gradient surface; added a personalized slogan under the KennysWilly wordmark; kept navigation beneath the name/slogan; preserved the ticker directly under the masthead; and moved the live Twitch section immediately below the ticker. The movie list is grounded in the public `kennyswilly` Letterboxd watched-films page and remains editable in `client/src/data/media-wall.ts`.
+Updated the media field so every visible rotation maintains a minimum mix of music artwork, Letterboxd films, and television title cards. Removed the floating side music/stream status dock from the homepage; the primary Twitch live section and music player remain in the page flow.

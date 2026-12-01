@@ -5,7 +5,6 @@ import Highlights from "@/components/Highlights";
 import MarketsSection from "@/components/MarketsSection";
 import { Footer, Socials, StreamForms, TwitchSection } from "@/components/AboutSocial";
 import MediaWall, { useReducedMotion } from "@/components/MediaWall";
-import ActiveFeedDock from "@/components/ActiveFeedDock";
 import { useActivity, useMusic } from "@/hooks/usePublicData";
 import snapshot from "@/data/spotify-snapshot.json";
 import { titleCardWallItems } from "@/data/media-wall";
@@ -33,7 +32,6 @@ export default function Home() {
     <a href="#twitch" className="skip-link">Skip to the live feed</a>
     <Navigation />
     <main><Hero paused={paused || reduced} setPaused={setPaused} /><Ticker /><TwitchSection /><Highlights /><StreamForms /><MusicSection data={music.data} loading={music.isLoading} error={music.isError} retry={() => void music.refetch()} activity={activity.data} activityLoading={activity.isLoading} activityError={activity.isError} retryActivity={() => void activity.refetch()} /><MarketsSection /><Socials /></main>
-    <ActiveFeedDock />
     <Footer />
   </div>;
 }
