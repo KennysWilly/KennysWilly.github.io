@@ -18,10 +18,10 @@ const powerRankings = entries([
 
 export const NBA_FALLBACK: NBAResponse = {
   status: "disconnected", updatedAt: "2026-11-28T00:00:00.000Z", sourceUpdatedAt: "2026-11-28T00:00:00.000Z",
-  team: { name: "Oklahoma City Thunder", abbreviation: "OKC", record: "10-9", standing: "Current ESPN team snapshot", logo: "https://a.espncdn.com/i/teamlogos/nba/500/okc.png" },
+  team: { name: "Oklahoma City Thunder", abbreviation: "OKC", record: "10-9", standing: "Current ESPN team record", logo: "https://a.espncdn.com/i/teamlogos/nba/500/okc.png" },
   shai: { name: "Shai Gilgeous-Alexander", seasonStats: [{ label: "PTS", value: "32.1" }, { label: "REB", value: "4.1" }, { label: "AST", value: "4.7" }, { label: "FG%", value: "48.0" }], lastGame: { opponent: "Minnesota Timberwolves", result: "L 113–106", date: "Nov 26, 2026", stats: [{ label: "PTS", value: "32" }, { label: "REB", value: "3" }, { label: "AST", value: "5" }, { label: "MIN", value: "37" }] } },
-  injuries: ["Nikola Topic", "Aday Mara", "Jaylin Williams", "Jalen Williams", "Thomas Sorber", "Cason Wallace", "Chet Holmgren"].map(name => ({ name, status: "Listed by ESPN", detail: "Live status unavailable in fallback", comment: "Open ESPN for the current provider status.", returnDate: null })), mvpLadder, powerRankings, sources: NBA_SOURCES,
-  message: "Using the verified Nov. 28 snapshot while the live feed connects.",
+  injuries: ["Nikola Topic", "Aday Mara", "Jaylin Williams", "Jalen Williams", "Thomas Sorber", "Cason Wallace", "Chet Holmgren"].map(name => ({ name, status: "Listed by ESPN", detail: "Status listed by ESPN", comment: "Open ESPN for the current provider status.", returnDate: null })), mvpLadder, powerRankings, sources: NBA_SOURCES,
+  message: "Live cards refresh approximately every minute.",
 };
 
 export function parseNbaTeam(value: unknown): NBAResponse["team"] {

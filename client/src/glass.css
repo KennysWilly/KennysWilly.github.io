@@ -698,3 +698,36 @@ body { background:#0b0809 !important; }
 .clip-card.is-selected .clip-platform { color:#fff5f0 !important; background:#8f2638 !important; }
 @media(max-width:700px) { .active-feed-dock { top:auto; right:12px; bottom:14px; width:min(310px,calc(100vw - 24px)); transform:rotate(-1deg); } .active-feed-twitch { width:min(330px,calc(100vw - 24px)); } @keyframes active-feed-arrive { from { opacity:0; transform:translateY(18px) rotate(2deg); } to { opacity:1; transform:rotate(-1deg); } } }
 @media(prefers-reduced-motion:reduce) { .active-feed-dock, .active-feed-vinyl, .active-feed-pulse { animation:none !important; } }
+
+/* HERO SPLIT STAGE: album wall left, main Twitch dock right. */
+.hero { min-height:0 !important; overflow:hidden; background:#0d0b0d !important; }
+.hero-stage { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); min-height:700px; }
+.hero-left-stage { position:relative; min-width:0; min-height:700px; overflow:hidden; border-right:3px solid #0a0a0b; }
+.hero-left-stage > .album-wall { position:absolute; inset:0; width:100%; height:100%; }
+.hero-left-stage > .hero-content { width:100%; min-height:700px; height:100%; padding:52px 8% 40px; background:linear-gradient(135deg,rgba(18,10,14,.9),rgba(24,12,17,.72) 55%,rgba(10,8,10,.42)) !important; border:0 !important; border-right:0 !important; box-shadow:none !important; transform:none !important; }
+.hero-left-stage > .wall-sticker { right:8%; }
+.hero-left-stage > .wall-caption { right:8%; }
+.hero-live-dock { min-width:0; min-height:700px; background:linear-gradient(145deg,#29131a,#100b0e 70%); }
+.hero-live-dock .twitch-section { height:100%; padding:0; border:0; }
+.hero-live-dock .twitch-panel { min-height:700px; height:100%; grid-template-columns:1fr; gap:26px; padding:34px; border:0 !important; box-shadow:none !important; transform:none !important; }
+.hero-live-dock .twitch-copy h2 { font-size:clamp(46px,5vw,76px); }
+.hero-live-dock .twitch-copy p { max-width:34rem; }
+.hero-live-dock .twitch-console { border-left:0; border-top:2px solid rgba(216,212,207,.24); padding:26px 0 0; }
+.hero-live-dock .twitch-console::before { top:8px; }
+.trailer-shell { position:relative; }
+.trailer-play { position:absolute; inset:0; margin:auto; width:86px; height:86px; display:flex; align-items:center; justify-content:center; border:2px solid #f1e8e5; border-radius:50%; background:linear-gradient(145deg,#a83d50,#3d1420); color:#fff5f0; box-shadow:0 0 0 8px rgba(184,60,76,.18),5px 5px 0 #080607; font:700 10px 'Space Mono',monospace; transition:transform .18s ease,filter .18s ease; }
+.trailer-play:hover { transform:scale(1.08); filter:brightness(1.15); }
+.trailer-play span { margin-left:3px; }
+@media(max-width:900px) {
+  .hero-stage { grid-template-columns:1fr; }
+  .hero-left-stage, .hero-live-dock { min-height:620px; }
+  .hero-left-stage { border-right:0; border-bottom:3px solid #0a0a0b; }
+  .hero-left-stage > .hero-content { min-height:620px; }
+  .hero-live-dock .twitch-panel { min-height:620px; }
+}
+@media(max-width:580px) {
+  .hero-left-stage, .hero-live-dock { min-height:0; }
+  .hero-left-stage { min-height:620px; }
+  .hero-live-dock .twitch-panel { min-height:0; padding:25px 5%; }
+  .hero-live-dock .twitch-copy h2 { font-size:43px; }
+}

@@ -10,7 +10,7 @@ const LANYARD_URLS = [
 
 async function readJson<T>(url: string): Promise<T> {
   const response = await fetch(url, { signal: AbortSignal.timeout(15000) });
-  if (!response.ok) throw new Error("The connection is taking a breather. Try again soon.");
+  if (!response.ok) throw new Error("This feed is taking a breather. Try again soon.");
   return response.json() as Promise<T>;
 }
 
@@ -42,7 +42,7 @@ async function readNBA(): Promise<NBAResponse> {
     shai: shai.status === "fulfilled" ? parseNbaShai(shai.value) : NBA_FALLBACK.shai,
     injuries: injuries.status === "fulfilled" ? parseNbaInjuries(injuries.value) : NBA_FALLBACK.injuries,
     sources: NBA_SOURCES,
-    message: connected === 3 ? "Public ESPN feeds connected. Weekly NBA.com lists remain source snapshots." : "One or more public feeds were unavailable; verified fallback values remain visible.",
+    message: connected === 3 ? "Public ESPN feeds are current. Weekly NBA.com lists are source-linked." : "Some live numbers are taking a breather; the latest available figures remain visible.",
   };
 }
 

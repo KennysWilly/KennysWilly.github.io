@@ -3,7 +3,7 @@ import Hero, { Navigation, Ticker } from "@/components/Hero";
 import MusicSection from "@/components/MusicSection";
 import Highlights from "@/components/Highlights";
 import MarketsSection from "@/components/MarketsSection";
-import { Footer, Socials, StreamForms, TwitchSection } from "@/components/AboutSocial";
+import { Footer, Socials, StreamForms } from "@/components/AboutSocial";
 import AlbumWall, { useReducedMotion } from "@/components/AlbumWall";
 import ActiveFeedDock from "@/components/ActiveFeedDock";
 import { useActivity, useMusic } from "@/hooks/usePublicData";
@@ -31,7 +31,7 @@ export default function Home() {
     <AlbumWall albums={albums} paused={paused || reduced} interactive={false} className="full-page-album-wall" />
     <a href="#music" className="skip-link">Skip to music and playlists</a>
     <Navigation />
-    <main><Hero albums={albums} paused={paused || reduced} setPaused={setPaused} connected={Boolean(music.data?.albums.length)} /><Ticker /><TwitchSection /><Highlights /><StreamForms /><MusicSection data={music.data} loading={music.isLoading} error={music.isError} retry={() => void music.refetch()} activity={activity.data} activityLoading={activity.isLoading} activityError={activity.isError} retryActivity={() => void activity.refetch()} /><MarketsSection /><Socials /></main>
+    <main><Hero albums={albums} paused={paused || reduced} setPaused={setPaused} /><Ticker /><Highlights /><StreamForms /><MusicSection data={music.data} loading={music.isLoading} error={music.isError} retry={() => void music.refetch()} activity={activity.data} activityLoading={activity.isLoading} activityError={activity.isError} retryActivity={() => void activity.refetch()} /><MarketsSection /><Socials /></main>
     <ActiveFeedDock />
     <Footer />
   </div>;

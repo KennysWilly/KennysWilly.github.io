@@ -29,11 +29,11 @@ export default function MusicSection({ data, loading, error, retry, activity, ac
   const now = error ? null : data?.nowPlaying;
   const liveActivity = activity?.activities[0];
   const spotifyActivity = activity?.spotify;
-  const playback = error ? "error" : data?.playbackStatus ?? "disconnected";
+  const playback = error ? "error" : data?.playbackStatus ?? "inactive";
   const topArtists = data?.topArtists?.length ? data.topArtists.join(" / ") : "Kanye West / MF DOOM / D’Angelo / Marvin Gaye";
-  const stateTitle = loading ? "Checking the speakers…" : playback === "error" ? "Connection taking a break." : playback === "disconnected" ? "Live listening is off." : playback === "inactive" ? "A little quiet right now." : playback === "paused" ? "On pause." : "On the speakers.";
+  const stateTitle = loading ? "Checking the speakers…" : playback === "error" ? "The speakers are taking a break." : playback === "inactive" ? "Live listening is off." : playback === "paused" ? "On pause." : "On the speakers.";
   const activityTitle = activityLoading ? "Checking live status…" : spotifyActivity?.name ?? liveActivity?.name ?? (now ? now.name : "Nothing live right now");
-  const activityDescription = spotifyActivity ? spotifyActivity.album : liveActivity ? [liveActivity.details, liveActivity.state].filter(Boolean).join(" · ") || "Active on Discord." : now ? now.album : activityError ? "Couldn't reach Discord right now. Try again in a minute." : "No current Discord activity.";
+  const activityDescription = spotifyActivity ? spotifyActivity.album : liveActivity ? [liveActivity.details, liveActivity.state].filter(Boolean).join(" · ") || "Active on Discord." : now ? now.album : activityError ? "Discord activity is taking a break." : "No current Discord activity.";
 
   return <section className="section music-section" id="music" aria-labelledby="music-title">
     <div className="section-top"><div><div className="eyebrow">04 / MUSIC</div><h2 id="music-title">WHAT I'M PLAYING<span className="orange-text">.</span></h2></div><p>{topArtists}.<br />The names getting the most spins.</p></div>
@@ -46,6 +46,6 @@ export default function MusicSection({ data, loading, error, retry, activity, ac
         {spotifyActivity ? <a href={spotifyActivity.url} target="_blank" rel="noopener noreferrer" className="text-link">LISTEN ON SPOTIFY <ArrowUpRight size={16} /></a> : liveActivity?.url ? <a href={liveActivity.url} target="_blank" rel="noopener noreferrer" className="text-link">OPEN ACTIVITY <ArrowUpRight size={16} /></a> : now ? <><div className="track-progress"><span style={{ width: `${Math.min(100, (now.progressMs / Math.max(1, now.durationMs)) * 100)}%` }} /></div><a href={now.url} target="_blank" rel="noopener noreferrer" className="text-link">LISTEN ON SPOTIFY <ArrowUpRight size={16} /></a></> : activityError ? <button className="text-link" onClick={retryActivity}>TRY AGAIN <ArrowRight size={16} /></button> : <div className="connection-note"><span />{activityLoading ? "CHECKING LANYARD" : "NOTHING LIVE RIGHT NOW"}</div>}
       </aside>
     </div>
-    <p className="source-note">{data?.albums.length ? "Wallpaper artwork syncs from my Spotify collection." : "Wallpaper: a snapshot of actual songs in my public playlists. Private-library data is intentionally not shown here."}</p>
+    <p className="source-note">{data?.albums.length ? "Wallpaper artwork syncs from my Spotify collection." : "Wallpaper: artwork from actual songs in my public playlists. Private-library data is intentionally not shown here."}</p>
   </section>;
 }

@@ -1,6 +1,7 @@
 import { ArrowDown, ArrowUpRight, Pause, Play, Twitch, Zap } from "lucide-react";
 import type { Album } from "../../../shared/integrations";
 import AlbumWall from "./AlbumWall";
+import { TwitchSection } from "./AboutSocial";
 
 export function Navigation() {
   return <header className="site-header">
@@ -10,18 +11,23 @@ export function Navigation() {
   </header>;
 }
 
-export default function Hero({ albums, paused, setPaused, connected }: { albums: Album[]; paused: boolean; setPaused: (value: boolean) => void; connected: boolean }) {
+export default function Hero({ albums, paused, setPaused }: { albums: Album[]; paused: boolean; setPaused: (value: boolean) => void }) {
   return <section className="hero" aria-labelledby="hero-title">
-    <AlbumWall albums={albums} paused={paused} />
-    <div className="hero-content">
-      <div className="eyebrow"><span className="status-dot" /> STREAMS / MUSIC / HOOPS</div>
-      <h1 id="hero-title"><span className="hero-kenny">KENNYS</span><span className="hero-willy">WILLY</span><span className="hero-asterisk" aria-hidden="true">✳</span></h1>
-      <p>The live feed, music, and hoops.</p>
-      <div className="hero-actions"><a className="brutal-button orange" href="https://www.twitch.tv/kennyswillyy" target="_blank" rel="noopener noreferrer"><Twitch size={20} /> WATCH LIVE <ArrowUpRight size={20} /></a><a className="brutal-button" href="#music">SEE WHAT'S PLAYING <ArrowDown size={19} /></a></div>
-      <div className="hero-footnote"><Zap size={17} fill="currentColor" /> MUSIC ON. THUNDER UP.</div>
+    <div className="hero-stage">
+      <div className="hero-left-stage">
+        <AlbumWall albums={albums} paused={paused} />
+        <div className="hero-content">
+          <div className="eyebrow"><span className="status-dot" /> STREAMS / MUSIC / HOOPS</div>
+          <h1 id="hero-title"><span className="hero-kenny">KENNYS</span><span className="hero-willy">WILLY</span><span className="hero-asterisk" aria-hidden="true">✳</span></h1>
+          <p>The live feed, music, and hoops.</p>
+          <div className="hero-actions"><a className="brutal-button orange" href="https://www.twitch.tv/kennyswillyy" target="_blank" rel="noopener noreferrer"><Twitch size={20} /> WATCH LIVE <ArrowUpRight size={20} /></a><a className="brutal-button" href="#music">SEE WHAT'S PLAYING <ArrowDown size={19} /></a></div>
+          <div className="hero-footnote"><Zap size={17} fill="currentColor" /> MUSIC ON. THUNDER UP.</div>
+        </div>
+        <div className="wall-sticker"><span>NO SKIPS.</span><strong>MY<br />ROTATION.</strong><span>KENNYSWILLY</span></div>
+        <div className="wall-caption"><span>MY SPOTIFY WALL</span><button onClick={() => setPaused(!paused)} aria-label={paused ? "Resume album wallpaper animation" : "Pause album wallpaper animation"}>{paused ? <Play size={15} /> : <Pause size={15} />}</button></div>
+      </div>
+      <div className="hero-live-dock"><TwitchSection /></div>
     </div>
-    <div className="wall-sticker"><span>NO SKIPS.</span><strong>MY<br />ROTATION.</strong><span>KENNYSWILLY</span></div>
-    <div className="wall-caption"><span>{connected ? "MY SPOTIFY LIBRARY" : "FROM MY SPOTIFY PLAYLISTS"}</span><button onClick={() => setPaused(!paused)} aria-label={paused ? "Resume album wallpaper animation" : "Pause album wallpaper animation"}>{paused ? <Play size={15} /> : <Pause size={15} />}</button></div>
   </section>;
 }
 
