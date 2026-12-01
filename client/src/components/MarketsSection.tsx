@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { ArrowUpRight, BarChart3, ExternalLink, Globe2, Newspaper } from "lucide-react";
 import { useNBA } from "@/hooks/usePublicData";
 import NBASection from "@/components/NBASection";
+import newsSnapshot from "@/data/news.json";
 
 const symbols = [
   { id: "SPY", label: "S&P 500", tv: "AMEX:SPY" },
@@ -10,15 +11,6 @@ const symbols = [
   { id: "NVDA", label: "NVIDIA", tv: "NASDAQ:NVDA" },
   { id: "TSLA", label: "Tesla", tv: "NASDAQ:TSLA" },
   { id: "BTCUSD", label: "Bitcoin", tv: "COINBASE:BTCUSD" },
-];
-
-const newsItems = [
-  { section: "INTERNATIONAL", source: "REUTERS", title: "Trump announces new tariffs, undeterred by midterms defeat", url: "https://www.reuters.com/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/" },
-  { section: "INTERNATIONAL", source: "AP", title: "Trump heads to China, betting on unscripted diplomacy with Xi and Putin", url: "https://apnews.com/article/trump-xi-marcos-apec-china-philippines-3fc8110f4b4414bfb2c03596f61da862" },
-  { section: "INTERNATIONAL", source: "AP", title: "Ukrainian drones and missiles strike Kerch Bridge that links Russia with Crimea", url: "https://apnews.com/article/russia-ukraine-war-bridge-crimea-drones-missiles-df4b867cf8f70e88843d8fefea5d643c" },
-  { section: "U.S. CULTURE", source: "REUTERS", title: "Culture Current: interviews with the people shaping music, film, fashion, and ideas", url: "https://www.reuters.com/lifestyle/culture-current/" },
-  { section: "U.S. CULTURE", source: "REUTERS", title: "Bella Poarch on her debut album and making music beyond virality", url: "https://www.reuters.com/lifestyle/culture-current/" },
-  { section: "U.S. CULTURE", source: "AP", title: "David Beckham sues after his fragrance is sold in gas stations and discount stores", url: "https://apnews.com/article/david-beckham-perfume-lawsuit-poundland-48901f3e47194ae00b855dc626d9cfe4" },
 ];
 
 function chartUrl(symbol: string) {
@@ -31,6 +23,8 @@ export default function MarketsSection() {
   const [selectedView, setSelectedView] = useState<"nba" | "news" | "markets">("nba");
   const nba = useNBA();
   const active = useMemo(() => symbols.find(symbol => symbol.id === selected) ?? symbols[0], [selected]);
+  const newsItems = newsSnapshot.items;
+  const newsUpdated = new Date(newsSnapshot.updatedAt).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
 
   return <section className="section markets-section" id="markets" aria-labelledby="markets-title">
     <div className="section-top"><div><div className="eyebrow"><BarChart3 size={15} /> 05 / MARKET PULSE</div><h2 id="markets-title">MARKET<br />PULSE<span className="orange-text">.</span></h2></div><p>The world outside of the stream</p></div>
@@ -46,7 +40,7 @@ export default function MarketsSection() {
       </div> : <div className="world-news-dock beyond-stream-panel">
         <div className="world-news-heading"><div><span className="markets-kicker"><Newspaper size={14} /> SOURCE-LINKED WORLD NEWS</span><h3>THE OTHER<br />TAPE<span className="orange-text">.</span></h3></div><p>International reporting and U.S. culture coverage.<br />Open the source for the full story.</p></div>
         <div className="world-news-grid">{newsItems.map((item, index) => <a className={`world-news-card ${item.section === "U.S. CULTURE" ? "culture" : "international"}`} key={`${item.source}-${index}`} href={item.url} target="_blank" rel="noopener noreferrer"><div className="world-news-card-top"><span>{item.section}</span><b>{item.source}</b></div><h4>{item.title}</h4><span className="world-news-open">READ SOURCE <ArrowUpRight size={14} /></span></a>)}</div>
-        <p className="world-news-note">Source-transparent rather than “unbiased”: Reuters and AP are attributed wire services, and this rail does not replace reading the full article or comparing coverage.</p>
+        <p className="world-news-note">Updated {newsUpdated} · {newsSnapshot.message} Source-transparent rather than “unbiased”: each card links through Google News to the attributed publisher.</p>
       </div>}
     </div>
   </section>;

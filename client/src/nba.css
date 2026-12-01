@@ -7,3 +7,8 @@
 @media(max-width:480px){.nba-panel-heading{display:block}.nba-alligator{width:88vw;height:145px;margin:-4px auto -14px}.nba-ranking-list,.nba-injuries-list{grid-template-columns:1fr}.nba-stat-strip strong{font-size:20px}}
 
 .nba-thunder-rank{display:grid;grid-template-columns:auto auto 1fr;align-items:baseline;gap:8px;margin:10px 0 12px;padding:8px 0;border-top:1px solid #5b3038;border-bottom:1px solid #5b3038}.nba-thunder-rank span{color:#e0a2a9;font:700 9px 'Space Mono',monospace}.nba-thunder-rank b{color:#fff5f0;font:400 25px 'Archivo Black',sans-serif}.nba-thunder-rank small{color:#b9b4b2;font:9px 'Space Mono',monospace}.nba-source-spacer{display:block;height:7px}.nba-mvp-card{margin-top:10px}.trailer-caption{position:absolute;z-index:2;left:12px;top:12px;display:flex;align-items:center;gap:7px;padding:6px 8px;background:rgba(9,6,7,.76);border:1px solid rgba(255,235,230,.3);box-shadow:2px 2px 0 #090607;pointer-events:none}.trailer-caption strong,.trailer-caption span{color:#fff5f0;font:700 8px 'Space Mono',monospace;letter-spacing:.08em}.trailer-caption span{color:#d0b9b8;font-size:7px}@media(max-width:480px){.nba-thunder-rank{grid-template-columns:auto auto;}.nba-thunder-rank small{grid-column:1/-1}}
+
+/* Supplied prehistoric alligator reference: keep the monster jaw prominent in GOAT WATCH. */
+.nba-alligator { width:min(42vw,460px); height:230px; object-fit:contain; object-position:center bottom; mix-blend-mode:normal; filter:saturate(.78) contrast(1.14) brightness(.86) drop-shadow(12px 14px 0 #080607); border:2px solid #5b3038; background:#0a0a0b; }
+@media(max-width:760px) { .nba-alligator { width:78vw; height:190px; } }
+@media(max-width:480px) { .nba-alligator { width:94vw; height:180px; } }
