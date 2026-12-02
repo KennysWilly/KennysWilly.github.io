@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import type { ActivityResponse, MusicResponse, ClipsResponse, TwitchStatusResponse, NBAResponse } from "../../../shared/integrations";
-import { NBA_FALLBACK, NBA_SOURCES, parseNbaInjuries, parseNbaShai, parseNbaTeam } from "@/data/nba";
+import { NBA_FALLBACK, NBA_SOURCES, parseNbaGameLog, parseNbaInjuries, parseNbaShai, parseNbaTeam } from "@/data/nba";
 
 const isStaticBuild = import.meta.env.VITE_STATIC_BUILD === "true";
 const LANYARD_URLS = [
@@ -28,21 +28,23 @@ async function readTwitchStatus(): Promise<TwitchStatusResponse> {
 }
 
 async function readNBA(): Promise<NBAResponse> {
-  const [team, shai, injuries] = await Promise.allSettled([
+  const [team, shai, gamelog, injuries] = await Promise.allSettled([
     readJson<unknown>(NBA_SOURCES.team),
     readJson<unknown>("https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4278073"),
+    readJson<unknown>("https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4278073/gamelog"),
     readJson<unknown>(NBA_SOURCES.injuries),
   ]);
-  const connected = [team, shai, injuries].filter(result => result.status === "fulfilled").length;
+  const connected = [team, shai, gamelog, injuries].filter(result => result.status === "fulfilled").length;
+  const parsedInjuries = injuries.status === "fulfilled" ? parseNbaInjuries(injuries.value) : [];
   return {
     ...NBA_FALLBACK,
-    status: connected === 3 ? "connected" : connected ? "error" : "disconnected",
+    status: connected === 4 ? "connected" : connected ? "error" : "disconnected",
     updatedAt: new Date().toISOString(),
     team: team.status === "fulfilled" ? parseNbaTeam(team.value) : NBA_FALLBACK.team,
-    shai: shai.status === "fulfilled" ? parseNbaShai(shai.value) : NBA_FALLBACK.shai,
-    injuries: injuries.status === "fulfilled" ? parseNbaInjuries(injuries.value) : NBA_FALLBACK.injuries,
+    shai: shai.status === "fulfilled" ? { ...parseNbaShai(shai.value), lastGame: gamelog.status === "fulfilled" ? parseNbaGameLog(gamelog.value) : NBA_FALLBACK.shai.lastGame } : NBA_FALLBACK.shai,
+    injuries: parsedInjuries.length ? parsedInjuries : NBA_FALLBACK.injuries,
     sources: NBA_SOURCES,
-    message: connected === 3 ? "Public ESPN feeds are current. Weekly NBA.com lists are source-linked." : "Some live numbers are taking a breather; the latest available figures remain visible.",
+    message: connected === 4 ? "Live ESPN numbers are current. NBA.com editorial lists are refreshed daily and source-linked." : "Some live numbers are taking a breather; the latest valid snapshot remains visible.",
   };
 }
 

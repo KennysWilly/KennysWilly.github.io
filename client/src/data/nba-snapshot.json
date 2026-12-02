@@ -1,0 +1,345 @@
+{
+  "status": "connected",
+  "updatedAt": "2026-12-02T00:03:58.555033+00:00",
+  "sourceUpdatedAt": "2026-12-02T00:03:58.555033+00:00",
+  "team": {
+    "name": "Oklahoma City Thunder",
+    "abbreviation": "OKC",
+    "record": "11-10",
+    "standing": "10th in Western Conference Division",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
+  },
+  "shai": {
+    "name": "Shai Gilgeous-Alexander",
+    "seasonStats": [
+      {
+        "label": "PTS",
+        "value": "32.0"
+      },
+      {
+        "label": "REB",
+        "value": "4.0"
+      },
+      {
+        "label": "AST",
+        "value": "4.9"
+      },
+      {
+        "label": "FG%",
+        "value": "48.0"
+      }
+    ],
+    "lastGame": {
+      "opponent": "Brooklyn Nets",
+      "result": "W 109-101",
+      "date": "Dec 1, 2026",
+      "stats": [
+        {
+          "label": "PTS",
+          "value": "31"
+        },
+        {
+          "label": "REB",
+          "value": "6"
+        },
+        {
+          "label": "AST",
+          "value": "6"
+        },
+        {
+          "label": "MIN",
+          "value": "36"
+        }
+      ]
+    }
+  },
+  "injuries": [
+    {
+      "name": "Jaylin Williams",
+      "status": "Out",
+      "detail": "Spasms",
+      "comment": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
+      "returnDate": "2026-12-09"
+    },
+    {
+      "name": "Jalen Williams",
+      "status": "Out",
+      "detail": "Fracture",
+      "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",
+      "returnDate": "2027-03-02"
+    },
+    {
+      "name": "Thomas Sorber",
+      "status": "Out",
+      "detail": "Knee",
+      "comment": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",
+      "returnDate": "2027-01-31"
+    },
+    {
+      "name": "Cason Wallace",
+      "status": "Out",
+      "detail": "Surgery",
+      "comment": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",
+      "returnDate": "2027-03-02"
+    },
+    {
+      "name": "Chet Holmgren",
+      "status": "Out",
+      "detail": "Knee",
+      "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
+      "returnDate": "2027-01-02"
+    }
+  ],
+  "mvpLadder": [
+    {
+      "rank": 1,
+      "name": "Luka Dončić",
+      "team": "LAL",
+      "detail": "36.6 PPG, 6.6 RPG, 7.7 APG"
+    },
+    {
+      "rank": 2,
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "detail": "30.7 PPG, 12.5 RPG, 3.8 BPG"
+    },
+    {
+      "rank": 3,
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "detail": "28.4 PPG, 12.7 RPG, 5.4 APG"
+    },
+    {
+      "rank": 4,
+      "name": "Nikola Jokić",
+      "team": "DEN",
+      "detail": "24.6 PPG, 10.9 RPG, 8.9 APG"
+    },
+    {
+      "rank": 5,
+      "name": "Alperen Sengun",
+      "team": "HOU",
+      "detail": "22.0 PPG, 9.3 RPG, 7.2 APG"
+    },
+    {
+      "rank": 6,
+      "name": "Karl-Anthony Towns",
+      "team": "NYK",
+      "detail": "21.2 PPG, 13.6 RPG, 4.2 APG"
+    },
+    {
+      "rank": 7,
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "detail": "27.3 PPG, 6.8 RPG, 6.8 APG"
+    },
+    {
+      "rank": 8,
+      "name": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "detail": "32.1 PPG, 4.1 RPG, 4.7 APG"
+    },
+    {
+      "rank": 9,
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "detail": "24.3 PPG, 6.3 RPG, 6.7 APG"
+    },
+    {
+      "rank": 10,
+      "name": "Tyrese Maxey",
+      "team": "PHI",
+      "detail": "25.9 PPG, 3.3 RPG, 5.7 APG"
+    }
+  ],
+  "powerRankings": [
+    {
+      "rank": 1,
+      "name": "San Antonio Spurs",
+      "team": "SAS",
+      "detail": "17-4 · last week 1"
+    },
+    {
+      "rank": 2,
+      "name": "Los Angeles Lakers",
+      "team": "LAL",
+      "detail": "16-4 · last week 2"
+    },
+    {
+      "rank": 3,
+      "name": "Houston Rockets",
+      "team": "HOU",
+      "detail": "15-5 · last week 5"
+    },
+    {
+      "rank": 4,
+      "name": "Minnesota Timberwolves",
+      "team": "MIN",
+      "detail": "15-6 · last week 8"
+    },
+    {
+      "rank": 5,
+      "name": "Portland Trail Blazers",
+      "team": "POR",
+      "detail": "14-6 · last week 10"
+    },
+    {
+      "rank": 6,
+      "name": "Philadelphia 76ers",
+      "team": "PHI",
+      "detail": "16-5 · last week 3"
+    },
+    {
+      "rank": 7,
+      "name": "Miami Heat",
+      "team": "MIA",
+      "detail": "12-7 · last week 4"
+    },
+    {
+      "rank": 8,
+      "name": "Memphis Grizzlies",
+      "team": "MEM",
+      "detail": "15-6 · last week 11"
+    },
+    {
+      "rank": 9,
+      "name": "Atlanta Hawks",
+      "team": "ATL",
+      "detail": "13-6 · last week 12"
+    },
+    {
+      "rank": 10,
+      "name": "New York Knicks",
+      "team": "NYK",
+      "detail": "12-8 · last week 6"
+    },
+    {
+      "rank": 11,
+      "name": "Dallas Mavericks",
+      "team": "DAL",
+      "detail": "12-7 · last week 16"
+    },
+    {
+      "rank": 12,
+      "name": "Denver Nuggets",
+      "team": "DEN",
+      "detail": "11-7 · last week 7"
+    },
+    {
+      "rank": 13,
+      "name": "Boston Celtics",
+      "team": "BOS",
+      "detail": "12-8 · last week 9"
+    },
+    {
+      "rank": 14,
+      "name": "Detroit Pistons",
+      "team": "DET",
+      "detail": "12-7 · last week 13"
+    },
+    {
+      "rank": 15,
+      "name": "Golden State Warriors",
+      "team": "GSW",
+      "detail": "11-9 · last week 18"
+    },
+    {
+      "rank": 16,
+      "name": "Orlando Magic",
+      "team": "ORL",
+      "detail": "9-10 · last week 21"
+    },
+    {
+      "rank": 17,
+      "name": "Cleveland Cavaliers",
+      "team": "CLE",
+      "detail": "9-11 · last week 15"
+    },
+    {
+      "rank": 18,
+      "name": "Toronto Raptors",
+      "team": "TOR",
+      "detail": "8-11 · last week 20"
+    },
+    {
+      "rank": 19,
+      "name": "Phoenix Suns",
+      "team": "PHX",
+      "detail": "9-10 · last week 17"
+    },
+    {
+      "rank": 20,
+      "name": "Oklahoma City Thunder",
+      "team": "OKC",
+      "detail": "10-10 · last week 14"
+    },
+    {
+      "rank": 21,
+      "name": "Washington Wizards",
+      "team": "WAS",
+      "detail": "7-13 · last week 19"
+    },
+    {
+      "rank": 22,
+      "name": "Chicago Bulls",
+      "team": "CHI",
+      "detail": "7-12 · last week 25"
+    },
+    {
+      "rank": 23,
+      "name": "Indiana Pacers",
+      "team": "IND",
+      "detail": "6-14 · last week 22"
+    },
+    {
+      "rank": 24,
+      "name": "Utah Jazz",
+      "team": "UTA",
+      "detail": "4-17 · last week 23"
+    },
+    {
+      "rank": 25,
+      "name": "Brooklyn Nets",
+      "team": "BKN",
+      "detail": "5-14 · last week 26"
+    },
+    {
+      "rank": 26,
+      "name": "New Orleans Pelicans",
+      "team": "NOP",
+      "detail": "6-15 · last week 28"
+    },
+    {
+      "rank": 27,
+      "name": "LA Clippers",
+      "team": "LA ",
+      "detail": "4-15 · last week 24"
+    },
+    {
+      "rank": 28,
+      "name": "Milwaukee Bucks",
+      "team": "MIL",
+      "detail": "3-18 · last week 30"
+    },
+    {
+      "rank": 29,
+      "name": "Charlotte Hornets",
+      "team": "CHA",
+      "detail": "4-14 · last week 27"
+    },
+    {
+      "rank": 30,
+      "name": "Sacramento Kings",
+      "team": "SAC",
+      "detail": "2-17 · last week 29"
+    }
+  ],
+  "sources": {
+    "team": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/25",
+    "shai": "https://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander",
+    "injuries": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
+    "mvp": "https://www.nba.com/news/kia-mvp-ladder-nov-27-2026",
+    "power": "https://www.nba.com/news/power-rankings-2026-27-week-7"
+  },
+  "message": "GOAT WATCH snapshot refreshed daily from ESPN and NBA.com; live browser feeds may refresh more often."
+}
