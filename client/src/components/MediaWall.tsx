@@ -111,7 +111,6 @@ export default function MediaWall({ albums, media, paused, interactive = false, 
     <div className="wall-illustration wall-illustration-one" />
     <div className="wall-illustration wall-illustration-two" />
     <div className="wall-cinema-light" />
-    <div className="wall-cinema-scanlines" />
     <div className="wall-grain" />
   </div>;
 }
