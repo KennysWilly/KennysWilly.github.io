@@ -31,7 +31,7 @@ export default function Home() {
     <MediaWall albums={albums} media={titleCardWallItems} paused={paused || reduced} interactive={false} className="full-page-media-wall" />
     <a href="#twitch" className="skip-link">Skip to the live feed</a>
     <Navigation />
-    <main><Hero paused={paused || reduced} setPaused={setPaused} /><Ticker /><TwitchSection /><Highlights /><StreamForms /><MusicSection data={music.data} loading={music.isLoading} error={music.isError} retry={() => void music.refetch()} activity={activity.data} activityLoading={activity.isLoading} activityError={activity.isError} retryActivity={() => void activity.refetch()} /><MarketsSection /><Socials /></main>
+    <main><Ticker /><Hero paused={paused || reduced} setPaused={setPaused} /><TwitchSection /><Highlights /><StreamForms /><MusicSection data={music.data} loading={music.isLoading} error={music.isError} retry={() => void music.refetch()} activity={activity.data} activityLoading={activity.isLoading} activityError={activity.isError} retryActivity={() => void activity.refetch()} /><MarketsSection /><Socials /></main>
     <Footer />
   </div>;
 }
