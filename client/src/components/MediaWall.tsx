@@ -2,7 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import type { Album } from "../../../shared/integrations";
 import type { WallMedia } from "@/data/media-wall";
 
-const TILE_COUNT = 64;
+const TILE_COUNT = 96;
+const ROW_COUNT = 3;
 const MAX_RECENT = 96;
 const MINIMUM_VISIBLE = { album: 8, movie: 8, show: 3 } as const;
 
@@ -101,13 +102,16 @@ export default function MediaWall({ albums, media, paused, interactive = false, 
       return { visible: current.visible.map((item, slot) => slot === index ? incoming : item), recent: [...current.recent.filter(key => key !== keyOf(incoming)), keyOf(outgoing)].slice(-MAX_RECENT) };
     });
   }, [source]);
+  const rowSize = Math.ceil(rotation.visible.length / ROW_COUNT);
   return <div className={`media-wall ${className}`} aria-hidden="true">
-    <div className="media-mosaic">{Array.from({ length: TILE_COUNT }, (_, index) => {
-      const item = rotation.visible[index];
-      return <Tile key={`${index}-${item ? keyOf(item) : "empty"}`} index={index} item={item} paused={paused} rotate={rotate} interactive={interactive} />;
-    })}</div>
+    <div className="media-mosaic">{Array.from({ length: ROW_COUNT }, (_, row) => <div className={`media-mosaic-row media-mosaic-row-${row + 1}`} key={row}>{rotation.visible.slice(row * rowSize, (row + 1) * rowSize).map((item, offset) => {
+      const index = row * rowSize + offset;
+      return <Tile key={`${index}-${keyOf(item)}`} index={index} item={item} paused={paused} rotate={rotate} interactive={interactive} />;
+    })}</div>)}</div>
     <div className="wall-illustration wall-illustration-one" />
     <div className="wall-illustration wall-illustration-two" />
+    <div className="wall-cinema-light" />
+    <div className="wall-cinema-scanlines" />
     <div className="wall-grain" />
   </div>;
 }
