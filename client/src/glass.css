@@ -1051,3 +1051,31 @@ main > .ticker + .hero .hero-actions { flex-wrap:wrap; }
   main > .ticker + .hero .hero-content::before,
   main > .ticker + .hero .hero-content::after { animation:none !important; }
 }
+
+
+/* TOP STAGE CLEANUP — keep the masthead, media field, and lower page visually separated. */
+.site-header::after { display:none !important; }
+.site-header { z-index:20 !important; }
+.top-hotlinks { z-index:19 !important; box-shadow:0 4px 0 #080507 !important; }
+main > .ticker { z-index:18 !important; }
+.full-page-media-wall {
+  position:absolute !important;
+  top:0 !important;
+  right:0 !important;
+  bottom:auto !important;
+  left:0 !important;
+  height:100svh !important;
+  min-height:760px;
+  z-index:0 !important;
+}
+.site { background:#0a0a0b !important; }
+main > .ticker + .hero { position:relative; z-index:2; }
+main > .ticker + .hero .hero-content { z-index:2; }
+main > .ticker + .hero + .twitch-section,
+main > .ticker + .hero + .twitch-section ~ * { position:relative; z-index:2; background-color:#0a0a0b; }
+@media(max-width:900px) {
+  .full-page-media-wall { min-height:820px; height:calc(100svh + 40px) !important; }
+}
+@media(max-width:580px) {
+  .full-page-media-wall { min-height:820px; height:calc(100svh + 90px) !important; }
+}
