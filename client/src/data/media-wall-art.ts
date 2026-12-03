@@ -1,4 +1,5 @@
 export const mediaWallArt: Record<string, string> = {
+  "How to Make a Killing": "/media-wall-art/how-to-make-a-killing.webp",
   "Barbie": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Barbie_Logo.svg/330px-Barbie_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "They Cloned Tyrone": "https://upload.wikimedia.org/wikipedia/en/5/53/They_cloned_tyrone_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "Late Night with the Devil": "https://upload.wikimedia.org/wikipedia/en/c/cb/Late_Night_with_the_Devil_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -42,6 +43,8 @@ export const mediaWallArt: Record<string, string> = {
   "The Boondocks (TV series)": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/The_Boondocks.png/330px-The_Boondocks.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "Samurai Champloo": "https://upload.wikimedia.org/wikipedia/en/4/48/Samurai_Champloo_key_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "The Wire": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/The_Wire_logo.svg/330px-The_Wire_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "The Sopranos": "/media-wall-art/the-sopranos.jpg",
+  "Regular Show": "/media-wall-art/regular-show.jpg",
   "Obsession": "https://upload.wikimedia.org/wikipedia/en/e/e0/Obsession_%28The_Hidden_Room%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "Us": "https://upload.wikimedia.org/wikipedia/en/0/00/Us_%282019%29_theatrical_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "War Dogs": "https://upload.wikimedia.org/wikipedia/en/5/52/War_Dogs_2016_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
