@@ -1,8 +1,7 @@
 import { ArrowDown, ArrowUpRight, Twitch, Zap } from "lucide-react";
 
 export function Navigation() {
-  return <>
-    <header className="site-header">
+  return <header className="site-header">
       <div className="masthead-copy">
         <a href="#top" className="wordmark" aria-label="KennysWilly home">KENNYS<span>WILLY</span><i /></a>
         <p className="masthead-slogan">THE FEED IS THE BRAND. PULL UP. TAKE A LOOK AT THE MIND BEHIND THE MAN.</p>
@@ -10,9 +9,11 @@ export function Navigation() {
       <div className="masthead-actions">
         <a className="header-cta" href="https://www.twitch.tv/kennyswillyy" target="_blank" rel="noopener noreferrer"><Twitch size={16} /> FIND ME ON TWITCH <ArrowUpRight size={16} /></a>
       </div>
-    </header>
-    <div className="top-hotlinks"><nav aria-label="Main navigation"><a href="#twitch">THE LIVE</a><a href="#clips">THE SHORTS</a><a href="#forms">FORMS</a><a href="#music">THE MUSIC</a><a href="#markets">MARKET PULSE</a><a href="#socials">SOCIALS</a></nav></div>
-  </>;
+    </header>;
+}
+
+export function TopHotlinks() {
+  return <div className="top-hotlinks"><nav aria-label="Main navigation"><a href="#twitch">THE LIVE</a><a href="#clips">THE SHORTS</a><a href="#forms">FORMS</a><a href="#music">THE MUSIC</a><a href="#markets">MARKET PULSE</a><a href="#socials">SOCIALS</a></nav></div>;
 }
 
 export default function Hero() {

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import Hero, { Navigation, Ticker } from "@/components/Hero";
+import Hero, { Navigation, Ticker, TopHotlinks } from "@/components/Hero";
 import MusicSection from "@/components/MusicSection";
 import Highlights from "@/components/Highlights";
 import MarketsSection from "@/components/MarketsSection";
@@ -59,7 +59,7 @@ export default function Home() {
     <MediaWall albums={albums} media={titleCardWallItems} paused={reduced} interactive={false} className="full-page-media-wall" />
     <a href="#twitch" className="skip-link">Skip to the live feed</a>
     <Navigation />
-    <main><Ticker /><Hero /><TwitchSection /><Highlights /><StreamForms /><MusicSection data={music.data} loading={music.isLoading} error={music.isError} retry={() => void music.refetch()} activity={activity.data} activityLoading={activity.isLoading} activityError={activity.isError} retryActivity={() => void activity.refetch()} /><MarketsSection /><Socials /></main>
+    <main><Hero /><TopHotlinks /><Ticker /><TwitchSection /><Highlights /><StreamForms /><MusicSection data={music.data} loading={music.isLoading} error={music.isError} retry={() => void music.refetch()} activity={activity.data} activityLoading={activity.isLoading} activityError={activity.isError} retryActivity={() => void activity.refetch()} /><MarketsSection /><Socials /></main>
     <Footer />
   </div>;
 }

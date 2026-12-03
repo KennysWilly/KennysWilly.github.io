@@ -42,6 +42,8 @@ function tileLayout(index: number): CSSProperties {
     "--tile-y": `${row * 15.5 - 10 + jitter(index + 31) * 7}vh`,
     "--tile-rotate": `${-4 + jitter(index + 61) * 8}deg`,
     "--tile-scale": `${0.82 + Math.abs(jitter(index + 91)) * 0.28}`,
+    "--tile-depth": `${Math.round(jitter(index + 121) * 90)}px`,
+    "--tile-delay": `${Math.round(Math.abs(jitter(index + 151)) * -7000)}ms`,
   } as CSSProperties;
 }
 
