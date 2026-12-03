@@ -1,11 +1,11 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-02T00:03:58.555033+00:00",
-  "sourceUpdatedAt": "2026-12-02T00:03:58.555033+00:00",
+  "updatedAt": "2026-12-03T15:00:33.800553+00:00",
+  "sourceUpdatedAt": "2026-12-03T15:00:33.800553+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
-    "record": "11-10",
+    "record": "11-11",
     "standing": "10th in Western Conference Division",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
   },
@@ -18,33 +18,33 @@
       },
       {
         "label": "REB",
-        "value": "4.0"
+        "value": "4.1"
       },
       {
         "label": "AST",
-        "value": "4.9"
+        "value": "5.0"
       },
       {
         "label": "FG%",
-        "value": "48.0"
+        "value": "47.4"
       }
     ],
     "lastGame": {
       "opponent": "Brooklyn Nets",
-      "result": "W 109-101",
-      "date": "Dec 1, 2026",
+      "result": "L 119-111",
+      "date": "Dec 3, 2026",
       "stats": [
         {
           "label": "PTS",
-          "value": "31"
+          "value": "33"
         },
         {
           "label": "REB",
-          "value": "6"
+          "value": "7"
         },
         {
           "label": "AST",
-          "value": "6"
+          "value": "8"
         },
         {
           "label": "MIN",
@@ -55,11 +55,18 @@
   },
   "injuries": [
     {
+      "name": "Ajay Mitchell",
+      "status": "Day-To-Day",
+      "detail": "Undisclosed",
+      "comment": "Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assists over 31 minutes.",
+      "returnDate": "2026-12-06"
+    },
+    {
       "name": "Jaylin Williams",
       "status": "Out",
       "detail": "Spasms",
       "comment": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
-      "returnDate": "2026-12-09"
+      "returnDate": "2026-12-10"
     },
     {
       "name": "Jalen Williams",
