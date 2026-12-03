@@ -1096,3 +1096,57 @@ main > .ticker + .hero + .twitch-section,
 main > .ticker + .hero + .twitch-section ~ * {
   background:transparent !important;
 }
+
+
+/* SCATTERED ART FIELD — irregular placement replaces the rigid horizontal media lines. */
+.full-page-media-wall .media-mosaic {
+  display:block !important;
+  inset:-8vh -10vw !important;
+  width:auto !important;
+  height:116vh !important;
+  transform:none !important;
+  animation:scatter-field-drift 38s ease-in-out infinite alternate !important;
+}
+.full-page-media-wall .media-mosaic-scatter {
+  position:absolute;
+  left:var(--tile-x);
+  top:var(--tile-y);
+  width:clamp(112px,10.2vw,184px);
+  height:clamp(148px,13.4vw,244px);
+  transform:rotate(var(--tile-rotate)) scale(var(--tile-scale));
+  transform-origin:center;
+  z-index:1;
+}
+.full-page-media-wall .media-mosaic-scatter .media-tile {
+  width:100%;
+  height:100%;
+  min-height:0;
+  animation:media-tile-float 8s ease-in-out infinite alternate;
+}
+.full-page-media-wall .media-mosaic-scatter:nth-child(3n) { z-index:3; }
+.full-page-media-wall .media-mosaic-scatter:nth-child(5n) { z-index:2; }
+@keyframes scatter-field-drift { from { transform:translate3d(-1.5vw,-1vh,0) rotate(-1deg); } to { transform:translate3d(1.5vw,1vh,0) rotate(1deg); } }
+@keyframes media-tile-float { from { margin-top:-3px; } to { margin-top:5px; } }
+
+/* GOAT WATCH — a small unobstructed Shai highlight window. */
+.nba-panel-heading { align-items:center !important; }
+.nba-shai-video { flex:0 0 clamp(150px,18vw,238px); width:clamp(150px,18vw,238px); aspect-ratio:16/9; overflow:hidden; border:1px solid #6b2331; background:#080607; box-shadow:inset 0 0 18px #000b,4px 4px 0 #080607; }
+.nba-shai-video iframe { display:block; width:100%; height:100%; border:0; pointer-events:auto; }
+
+/* WEIGHTED HOVER — docks and links lean toward the pointer like physical objects. */
+.brutal-button,.header-cta,.top-hotlinks a,.text-link,.network-link,.platform-link,.form-dock-tabs button,.market-tabs button,.beyond-stream-tabs button,.social-card,.clip-card,.twitch-panel,.form-dock,.markets-panel,.nba-panel,.playlist-card,.listening-card,.youtube-featured,.shorts-archive-copy,.shorts-archive-link {
+  transform-style:preserve-3d;
+  transition:transform .18s cubic-bezier(.2,.8,.2,1),filter .2s ease,box-shadow .2s ease !important;
+}
+.weighted-hover {
+  transform:translate3d(var(--hover-tx),var(--hover-ty),0) rotateX(var(--hover-rx)) rotateY(var(--hover-ry)) !important;
+}
+@media(max-width:580px) {
+  .full-page-media-wall .media-mosaic-scatter { width:clamp(92px,19vw,142px); height:clamp(122px,25vw,190px); }
+  .nba-panel-heading { align-items:flex-start !important; }
+  .nba-shai-video { width:170px; flex-basis:170px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .full-page-media-wall .media-mosaic,.full-page-media-wall .media-mosaic-scatter .media-tile { animation:none !important; }
+  .weighted-hover { transform:none !important; }
+}

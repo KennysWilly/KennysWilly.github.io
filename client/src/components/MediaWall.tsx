@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
+import type { CSSProperties } from "react";
 import type { Album } from "../../../shared/integrations";
 import type { WallMedia } from "@/data/media-wall";
 
 const TILE_COUNT = 96;
-const ROW_COUNT = 3;
 const MAX_RECENT = 96;
 const MINIMUM_VISIBLE = { album: 8, movie: 8, show: 3 } as const;
 
@@ -32,6 +32,17 @@ function createRotation(source: MediaItem[]): RotationState {
 function keyOf(item: MediaItem) { return item.kind === "album" ? item.image : item.id; }
 function countKinds(items: MediaItem[]) {
   return items.reduce((counts, item) => ({ ...counts, [item.kind]: counts[item.kind] + 1 }), { album: 0, movie: 0, show: 0 });
+}
+function tileLayout(index: number): CSSProperties {
+  const jitter = (seed: number) => (Math.sin(seed * 12.9898) * 43758.5453) % 1;
+  const column = index % 12;
+  const row = Math.floor(index / 12);
+  return {
+    "--tile-x": `${column * 9.1 - 8 + jitter(index + 1) * 5}vw`,
+    "--tile-y": `${row * 15.5 - 10 + jitter(index + 31) * 7}vh`,
+    "--tile-rotate": `${-4 + jitter(index + 61) * 8}deg`,
+    "--tile-scale": `${0.82 + Math.abs(jitter(index + 91)) * 0.28}`,
+  } as CSSProperties;
 }
 
 export function useReducedMotion() {
@@ -102,12 +113,8 @@ export default function MediaWall({ albums, media, paused, interactive = false, 
       return { visible: current.visible.map((item, slot) => slot === index ? incoming : item), recent: [...current.recent.filter(key => key !== keyOf(incoming)), keyOf(outgoing)].slice(-MAX_RECENT) };
     });
   }, [source]);
-  const rowSize = Math.ceil(rotation.visible.length / ROW_COUNT);
   return <div className={`media-wall ${className}`} aria-hidden="true">
-    <div className="media-mosaic">{Array.from({ length: ROW_COUNT }, (_, row) => <div className={`media-mosaic-row media-mosaic-row-${row + 1}`} key={row}>{rotation.visible.slice(row * rowSize, (row + 1) * rowSize).map((item, offset) => {
-      const index = row * rowSize + offset;
-      return <Tile key={`${index}-${keyOf(item)}`} index={index} item={item} paused={paused} rotate={rotate} interactive={interactive} />;
-    })}</div>)}</div>
+    <div className="media-mosaic">{rotation.visible.map((item, index) => <div className="media-mosaic-scatter" style={tileLayout(index)} key={`${index}-${keyOf(item)}`}><Tile index={index} item={item} paused={paused} rotate={rotate} interactive={interactive} /></div>)}</div>
     <div className="wall-illustration wall-illustration-one" />
     <div className="wall-illustration wall-illustration-two" />
     <div className="wall-cinema-light" />
