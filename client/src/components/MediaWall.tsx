@@ -75,7 +75,7 @@ function Tile({ item, index, paused, rotate, interactive }: { item?: MediaItem; 
 
   if (!item) return null;
   const content = item.kind === "album" ? (
-    <img src={interactive ? item.image : item.alternateImage ?? item.image} alt="" loading={index < 16 ? "eager" : "lazy"} />
+    <div className="album-package"><img src={interactive ? item.image : item.alternateImage ?? item.image} alt={`${item.name} by ${item.artist}`} loading={index < 16 ? "eager" : "lazy"} /><div className="album-package-label"><strong>{item.name}</strong><span>{item.artist}</span></div><i aria-hidden="true" /></div>
   ) : (
     <div className={`title-card title-card-${item.palette}`}>
       {item.image && <img className="title-card-art" src={item.image} alt="" loading={index < 16 ? "eager" : "lazy"} />}
@@ -117,7 +117,7 @@ export default function MediaWall({ albums, media, paused, interactive = false, 
     });
   }, [source]);
   return <div className={`media-wall ${className}`} aria-hidden="true">
-    <div className="media-mosaic">{rotation.visible.map((item, index) => <div className="media-mosaic-scatter" style={tileLayout(index)} key={`${index}-${keyOf(item)}`}><Tile index={index} item={item} paused={paused} rotate={rotate} interactive={interactive} /></div>)}</div>
+    <div className="media-mosaic">{rotation.visible.map((item, index) => <div className={`media-mosaic-scatter media-mosaic-scatter-${item.kind}`} style={tileLayout(index)} key={`${index}-${keyOf(item)}`}><Tile index={index} item={item} paused={paused} rotate={rotate} interactive={interactive} /></div>)}</div>
     <div className="wall-illustration wall-illustration-one" />
     <div className="wall-illustration wall-illustration-two" />
     <div className="wall-cinema-light" />
