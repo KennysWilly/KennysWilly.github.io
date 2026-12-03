@@ -1079,3 +1079,20 @@ main > .ticker + .hero + .twitch-section ~ * { position:relative; z-index:2; bac
 @media(max-width:580px) {
   .full-page-media-wall { min-height:820px; height:calc(100svh + 90px) !important; }
 }
+
+
+/* FULL-SITE MEDIA BACKDROP — the album / film / show field continues behind the entire page. */
+.full-page-media-wall {
+  position:fixed !important;
+  inset:0 !important;
+  width:100vw !important;
+  height:100vh !important;
+  min-height:0 !important;
+  z-index:0 !important;
+}
+.full-page-media-wall::after { display:none !important; }
+.site > .full-page-media-wall ~ * { position:relative; z-index:1; }
+main > .ticker + .hero + .twitch-section,
+main > .ticker + .hero + .twitch-section ~ * {
+  background:transparent !important;
+}

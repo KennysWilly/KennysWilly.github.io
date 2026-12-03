@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, Pause, Play, Twitch, Zap } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Twitch, Zap } from "lucide-react";
 
 export function Navigation() {
   return <>
@@ -15,7 +15,7 @@ export function Navigation() {
   </>;
 }
 
-export default function Hero({ paused, setPaused }: { paused: boolean; setPaused: (value: boolean) => void }) {
+export default function Hero() {
   return <section className="hero" aria-labelledby="hero-title">
     <div className="hero-content">
       <div className="eyebrow"><span className="status-dot" /> STREAMS / MUSIC / HOOPS / FILM</div>
@@ -23,7 +23,6 @@ export default function Hero({ paused, setPaused }: { paused: boolean; setPaused
       <p>A moving archive of the live feed, the records, the films, and whatever deserves another look.</p>
       <div className="hero-actions"><a className="brutal-button orange" href="#twitch"><Twitch size={20} /> WATCH THE FEED <ArrowDown size={20} /></a><a className="brutal-button" href="#music">SEE WHAT'S PLAYING <ArrowDown size={19} /></a></div>
       <div className="hero-footnote"><Zap size={17} fill="currentColor" /> MUSIC ON. THUNDER UP. KEEP MOVING.</div>
-      <div className="wall-caption"><span>MEDIA FIELD / 01</span><button onClick={() => setPaused(!paused)} aria-label={paused ? "Resume media field animation" : "Pause media field animation"}>{paused ? <Play size={15} /> : <Pause size={15} />}</button></div>
     </div>
   </section>;
 }
