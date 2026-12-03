@@ -1292,3 +1292,73 @@ main > .ticker + .twitch-section { border-top:0; }
   .album-package-label strong { font-size:10px; }
   .album-package-label span { font-size:6px; }
 }
+
+
+/* QUIETER RECORD SLEEVES — keep the square package treatment without extra metadata text. */
+.album-package-label { display:none !important; }
+
+/* SCROLLING NAV RAIL — starts in flow, then stays with the reader after it reaches the viewport edge. */
+.top-hotlinks {
+  position:sticky !important;
+  top:0;
+  z-index:30 !important;
+  padding-top:15px !important;
+  padding-bottom:14px !important;
+}
+.top-hotlinks nav a {
+  font-size:clamp(10px,1.05vw,13px) !important;
+  letter-spacing:.1em;
+  font-weight:700;
+  transition:color .2s ease,transform .2s ease,font-weight .2s ease,text-shadow .2s ease;
+}
+.top-hotlinks nav a.is-reached {
+  color:#fff4ef !important;
+  font-weight:900;
+  text-shadow:0 0 12px rgba(242,128,143,.75),2px 2px 0 #090607;
+  transform:translateY(-2px) scale(1.04);
+}
+@media(max-width:580px) { .top-hotlinks nav a { font-size:9px !important; } }
+
+/* MP3 HARDWARE PASS — the listening dock reads as a pocket player, with a calmer stats module beside it. */
+.retro-mp3-player {
+  background:linear-gradient(145deg,#394047 0%,#242a2f 44%,#111518 100%) !important;
+  border-color:#080b0d !important;
+  box-shadow:inset 2px 2px rgba(255,255,255,.18),inset -4px -5px rgba(0,0,0,.72),10px 10px 0 #451723,16px 16px 0 #080607 !important;
+}
+.retro-mp3-player::before {
+  content:'KW—MP3  /  MUSIC DECK 01';
+  color:#c6d88b;
+  border-color:#4f6252;
+  background:linear-gradient(180deg,#19251e,#0d1410);
+  box-shadow:inset 1px 1px rgba(224,244,179,.15),inset -2px -2px #070b08;
+}
+.retro-mp3-player::after { content:'▮▮▮  74%   STEREO'; color:#d8e798; }
+.retro-mp3-player > .card-overline { background:linear-gradient(180deg,#11191d,#252e32); border-color:#080b0d; }
+.retro-mp3-player .listening-art {
+  min-height:210px;
+  background:radial-gradient(circle at 50% 24%,rgba(191,215,132,.14),transparent 35%),linear-gradient(145deg,#1b2525,#0b1012);
+  border-color:#070b0d;
+  box-shadow:inset 3px 3px rgba(221,242,177,.08),inset -4px -4px rgba(0,0,0,.78),3px 3px 0 #52634a;
+}
+.retro-mp3-player .listening-art::before { content:'LCD / NOW PLAYING'; color:#c9dd8d; }
+.retro-mp3-player .listening-art::after { content:'MP3  •  128 KBPS'; color:#879a70; }
+.retro-mp3-player .listening-copy {
+  background:linear-gradient(180deg,#27372a,#17231c 47%,#101712);
+  border-color:#070b08;
+  box-shadow:inset 2px 2px rgba(214,233,176,.16),inset -3px -3px rgba(0,0,0,.66),3px 3px 0 #080607;
+}
+.retro-mp3-player .listening-copy h3 { color:#e0efb5 !important; }
+.stats-panel {
+  background:linear-gradient(145deg,#252b2d,#171b1d 52%,#101214) !important;
+  border-color:#080b0d !important;
+  box-shadow:inset 2px 2px rgba(224,244,179,.1),inset -3px -3px rgba(0,0,0,.68),8px 8px 0 #451723 !important;
+}
+.stats-panel .card-overline { color:#dce9ac; }
+.stats-provider-strip span { border-color:#4e604b; background:linear-gradient(145deg,#2f4134,#17221b); color:#dce9ac; }
+.stats-provider-strip span:last-child { background:linear-gradient(145deg,#252b2d,#15191b); color:#9eaa93; }
+.stats-window-note { color:#b9cc7d; }
+.stats-metrics > div { border-color:#405346; background:linear-gradient(145deg,#29372f,#19231e); box-shadow:inset 1px 1px rgba(224,244,179,.09),inset -2px -2px rgba(0,0,0,.56); }
+.stats-metrics strong { color:#e5f2bb; font-size:clamp(20px,2.5vw,30px); }
+.stats-metrics span,.stats-list-label { color:#b9cc7d; }
+.stats-lists p { color:#d9e0cf; }
+.stats-lists p b { color:#d5a0a5; }

@@ -75,7 +75,7 @@ function Tile({ item, index, paused, rotate, interactive }: { item?: MediaItem; 
 
   if (!item) return null;
   const content = item.kind === "album" ? (
-    <div className="album-package"><img src={interactive ? item.image : item.alternateImage ?? item.image} alt={`${item.name} by ${item.artist}`} loading={index < 16 ? "eager" : "lazy"} /><div className="album-package-label"><strong>{item.name}</strong><span>{item.artist}</span></div><i aria-hidden="true" /></div>
+    <div className="album-package"><img src={interactive ? item.image : item.alternateImage ?? item.image} alt={`${item.name} by ${item.artist}`} loading={index < 16 ? "eager" : "lazy"} /><i aria-hidden="true" /></div>
   ) : (
     <div className={`title-card title-card-${item.palette}`}>
       {item.image && <img className="title-card-art" src={item.image} alt="" loading={index < 16 ? "eager" : "lazy"} />}

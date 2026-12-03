@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { ArrowDown, ArrowUpRight, Twitch, Zap } from "lucide-react";
 
 export function Navigation() {
@@ -12,7 +13,21 @@ export function Navigation() {
 }
 
 export function TopHotlinks() {
-  return <div className="top-hotlinks"><nav aria-label="Main navigation"><a href="#twitch">THE LIVE</a><a href="#clips">THE SHORTS</a><a href="#forms">FORMS</a><a href="#music">THE MUSIC</a><a href="#markets">MARKET PULSE</a><a href="#socials">SOCIALS</a></nav></div>;
+  const [active, setActive] = useState("twitch");
+  useEffect(() => {
+    const ids = ["twitch", "clips", "forms", "music", "markets", "socials"];
+    const update = () => {
+      const marker = window.scrollY + Math.min(190, window.innerHeight * .28);
+      let reached = ids[0];
+      ids.forEach(id => { const section = document.getElementById(id); if (section && section.offsetTop <= marker) reached = id; });
+      setActive(current => current === reached ? current : reached);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => { window.removeEventListener("scroll", update); window.removeEventListener("resize", update); };
+  }, []);
+  return <div className="top-hotlinks"><nav aria-label="Main navigation">{[["twitch", "THE LIVE"], ["clips", "THE SHORTS"], ["forms", "FORMS"], ["music", "THE MUSIC"], ["markets", "MARKET PULSE"], ["socials", "SOCIALS"]].map(([id, label]) => <a className={active === id ? "is-reached" : ""} href={`#${id}`} key={id}>{label}</a>)}</nav></div>;
 }
 
 export default function Hero() {
