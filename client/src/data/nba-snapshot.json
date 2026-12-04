@@ -1,7 +1,7 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-03T15:00:33.800553+00:00",
-  "sourceUpdatedAt": "2026-12-03T15:00:33.800553+00:00",
+  "updatedAt": "2026-12-04T20:44:14.494820+00:00",
+  "sourceUpdatedAt": "2026-12-04T20:44:14.494820+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
@@ -100,63 +100,63 @@
   "mvpLadder": [
     {
       "rank": 1,
-      "name": "Luka Dončić",
-      "team": "LAL",
-      "detail": "36.6 PPG, 6.6 RPG, 7.7 APG"
+      "name": "Victor Wembanyama",
+      "team": "SAS",
+      "detail": "31 PPG, 12.5 RPG, 3.8 BPG"
     },
     {
       "rank": 2,
-      "name": "Victor Wembanyama",
-      "team": "SAS",
-      "detail": "30.7 PPG, 12.5 RPG, 3.8 BPG"
+      "name": "Luka Dončić",
+      "team": "LAL",
+      "detail": "36.3 PPG, 6.6 RPG, 7.9 APG"
     },
     {
       "rank": 3,
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
-      "detail": "28.4 PPG, 12.7 RPG, 5.4 APG"
+      "detail": "28.5 PPG, 12.9 RPG, 5.1 APG"
     },
     {
       "rank": 4,
-      "name": "Nikola Jokić",
-      "team": "DEN",
-      "detail": "24.6 PPG, 10.9 RPG, 8.9 APG"
+      "name": "Alperen Sengun",
+      "team": "HOU",
+      "detail": "22 PPG, 8.9 RPG, 7.2 APG"
     },
     {
       "rank": 5,
-      "name": "Alperen Sengun",
-      "team": "HOU",
-      "detail": "22.0 PPG, 9.3 RPG, 7.2 APG"
+      "name": "Nikola Jokić",
+      "team": "DEN",
+      "detail": "24.1 PPG, 11.2 RPG, 8.9 APG"
     },
     {
       "rank": 6,
       "name": "Karl-Anthony Towns",
       "team": "NYK",
-      "detail": "21.2 PPG, 13.6 RPG, 4.2 APG"
+      "detail": "21.5 PPG, 13.3 RPG, 4.3 APG"
     },
     {
       "rank": 7,
-      "name": "Jayson Tatum",
-      "team": "BOS",
-      "detail": "27.3 PPG, 6.8 RPG, 6.8 APG"
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "detail": "24.6 PPG, 6.5 RPG, 6.9 APG"
     },
     {
       "rank": 8,
-      "name": "Shai Gilgeous-Alexander",
-      "team": "OKC",
-      "detail": "32.1 PPG, 4.1 RPG, 4.7 APG"
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "detail": "26 PPG, 7.2 RPG, 6.9 APG"
     },
     {
       "rank": 9,
-      "name": "Cooper Flagg",
-      "team": "DAL",
-      "detail": "24.3 PPG, 6.3 RPG, 6.7 APG"
+      "name": "Tyrese Maxey",
+      "team": "PHI",
+      "detail": "25.1 PPG, 3.4 RPG, 5.7 APG"
     },
     {
       "rank": 10,
-      "name": "Tyrese Maxey",
-      "team": "PHI",
-      "detail": "25.9 PPG, 3.3 RPG, 5.7 APG"
+      "name": "Deni Avdija",
+      "team": "POR",
+      "detail": "23.7 PPG, 7.1 RPG, 5.9 APG"
     }
   ],
   "powerRankings": [
@@ -345,7 +345,7 @@
     "team": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/25",
     "shai": "https://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander",
     "injuries": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-    "mvp": "https://www.nba.com/news/kia-mvp-ladder-nov-27-2026",
+    "mvp": "https://www.nba.com/news/kia-mvp-ladder-dec-4-2026",
     "power": "https://www.nba.com/news/power-rankings-2026-27-week-7"
   },
   "message": "GOAT WATCH snapshot refreshed daily from ESPN and NBA.com; live browser feeds may refresh more often."
