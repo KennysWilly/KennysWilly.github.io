@@ -1,7 +1,7 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-05T20:22:50.636185+00:00",
-  "sourceUpdatedAt": "2026-12-05T20:22:50.636185+00:00",
+  "updatedAt": "2026-12-06T20:24:15.731118+00:00",
+  "sourceUpdatedAt": "2026-12-06T20:24:15.731118+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
@@ -54,13 +54,6 @@
     }
   },
   "injuries": [
-    {
-      "name": "Ajay Mitchell",
-      "status": "Day-To-Day",
-      "detail": "Undisclosed",
-      "comment": "Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assists over 31 minutes.",
-      "returnDate": "2026-12-06"
-    },
     {
       "name": "Jaylin Williams",
       "status": "Out",
