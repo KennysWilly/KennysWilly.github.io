@@ -685,7 +685,7 @@ describe("clips provider requests", () => {
       const url = new URL(String(input));
       if (url.pathname.endsWith("/search")) {
         expect(url.searchParams.get("channelId")).toBe(YOUTUBE_CHANNEL_ID);
-        expect(url.searchParams.get("order")).toBe("viewCount");
+        expect(url.searchParams.get("order")).toBe("date");
         expect(url.searchParams.get("type")).toBe("video");
         expect(url.searchParams.get("videoEmbeddable")).toBe("true");
         return json({

@@ -2,7 +2,8 @@ name: Refresh KennysWilly GOAT WATCH
 
 on:
   schedule:
-    - cron: "15 12 * * *"
+    # 09:00 UTC = 3:00 AM Central Standard Time.
+    - cron: "0 9 * * *"
   workflow_dispatch:
 
 permissions:

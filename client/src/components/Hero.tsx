@@ -1,11 +1,14 @@
 import { useEffect, useState } from "react";
 import { ArrowDown, ArrowUpRight, Twitch, Zap } from "lucide-react";
+import { socials } from "@/data/content";
 
 export function Navigation() {
   return <header className="site-header">
       <div className="masthead-copy">
         <a href="#top" className="wordmark" aria-label="KennysWilly home">KENNYS<span>WILLY</span><i /></a>
+        <p className="masthead-slogan">A moving archive of the live feed, the records, the films, and whatever deserves another look.</p>
       </div>
+      <nav className="masthead-socials" aria-label="KennysWilly social links">{socials.map(social => <a key={social.id} href={social.url} target="_blank" rel="noopener noreferrer">{social.name === "Support the stream" ? "SUPPORT" : social.name.toUpperCase()}</a>)}</nav>
       <div className="masthead-actions">
         <a className="header-cta" href="https://www.twitch.tv/kennyswillyy" target="_blank" rel="noopener noreferrer"><Twitch size={16} /> FIND ME ON TWITCH <ArrowUpRight size={16} /></a>
       </div>
@@ -35,7 +38,6 @@ export default function Hero() {
     <div className="hero-content">
       <div className="eyebrow"><span className="status-dot" /> STREAMS / MUSIC / HOOPS / FILM</div>
       <h1 id="hero-title"><span className="hero-kenny">KENNYS</span><span className="hero-willy">WILLY</span></h1>
-      <p>A moving archive of the live feed, the records, the films, and whatever deserves another look.</p>
       <div className="hero-actions"><a className="brutal-button orange" href="#twitch"><Twitch size={20} /> WATCH THE FEED <ArrowDown size={20} /></a><a className="brutal-button" href="#music">SEE WHAT'S PLAYING <ArrowDown size={19} /></a></div>
       <div className="hero-footnote"><Zap size={17} fill="currentColor" /> MUSIC ON. THUNDER UP. KEEP MOVING.</div>
     </div>

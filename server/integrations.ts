@@ -920,7 +920,7 @@ export function createIntegrations(options: Options = {}) {
         part: "snippet",
         channelId: YOUTUBE_CHANNEL_ID,
         type: "video",
-        order: "viewCount",
+        order: "date",
         videoEmbeddable: "true",
         maxResults: String(PAGE_SIZE),
         ...(pageToken ? { pageToken } : {}),
@@ -958,7 +958,7 @@ export function createIntegrations(options: Options = {}) {
     const rankingLabel =
       platform === "twitch"
         ? "Top available Twitch clips by views · all available dates · up to 100 sampled"
-        : "Public embeddable YouTube uploads · up to 100 API search results";
+        : "Newest public embeddable YouTube uploads · up to 100 API search results";
     return memo(
       `clips-${platform}`,
       value => (value.status === "connected" ? 15 * MINUTE : 15 * SECOND),

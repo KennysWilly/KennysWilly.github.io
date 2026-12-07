@@ -1362,3 +1362,23 @@ main > .ticker + .twitch-section { border-top:0; }
 .stats-metrics span,.stats-list-label { color:#b9cc7d; }
 .stats-lists p { color:#d9e0cf; }
 .stats-lists p b { color:#d5a0a5; }
+
+
+
+/* TOP SOCIAL RAIL — outbound links live with the identity, not buried in the footer. */
+.site-header { align-items:center !important; }
+.masthead-copy { display:flex; flex-direction:column; justify-content:center; }
+.masthead-slogan { margin:8px 0 0 !important; color:#d5c5c5; font:500 clamp(10px,1vw,13px)/1.45 'Space Mono',monospace; max-width:520px; }
+.masthead-socials { display:flex; flex-wrap:wrap; justify-content:flex-end; align-items:center; gap:8px 14px; max-width:440px; }
+.masthead-socials a { color:#eadbd9; font:700 9px/1 'Space Mono',monospace; letter-spacing:.08em; white-space:nowrap; transition:color .2s ease,transform .2s ease; }
+.masthead-socials a:hover { color:#f08b99; transform:translateY(-2px); text-decoration:none; }
+@media(max-width:900px) {
+  .masthead-socials { max-width:330px; gap:8px 11px; }
+  .masthead-socials a { font-size:8px; }
+}
+@media(max-width:580px) {
+  .masthead-socials { width:100%; max-width:none; justify-content:flex-start; order:3; }
+  .masthead-socials a { font-size:8px; }
+  .masthead-slogan { max-width:330px; }
+  .masthead-actions { order:4; }
+}
