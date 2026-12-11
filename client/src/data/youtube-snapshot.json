@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-10T00:00:21.095410+00:00",
+  "updatedAt": "2026-12-11T02:32:45.525144+00:00",
   "status": "connected",
   "rankingLabel": "Newest public YouTube uploads \u00b7 refreshed daily",
   "clips": [
+    {
+      "id": "Nuc0Nd-PsT0",
+      "platform": "youtube",
+      "title": "Fortnite is only good for one mode in 2026 #fortnite #carti #fortnitefestival",
+      "publishedAt": "2026-12-10T21:27:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Nuc0Nd-PsT0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Nuc0Nd-PsT0",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Nuc0Nd-PsT0",
+      "views": null
+    },
     {
       "id": "ynskVdVghKM",
       "platform": "youtube",
@@ -51,16 +61,6 @@
       "thumbnail": "https://i.ytimg.com/vi/GRkyJ2uQhb8/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=GRkyJ2uQhb8",
       "embedUrl": "https://www.youtube-nocookie.com/embed/GRkyJ2uQhb8",
-      "views": null
-    },
-    {
-      "id": "y1WX0K77eDE",
-      "platform": "youtube",
-      "title": "Man, not J-Dub. Hate seeing this happen to Jalen Williams. \ud83d\udc99\ud83e\udde1 #JDub #OKCThunder #NBA #Shorts",
-      "publishedAt": "2026-10-26T04:20:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/y1WX0K77eDE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=y1WX0K77eDE",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/y1WX0K77eDE",
       "views": null
     }
   ]
