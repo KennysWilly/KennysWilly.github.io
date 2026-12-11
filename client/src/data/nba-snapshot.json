@@ -1,7 +1,7 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-09T23:45:37.107781+00:00",
-  "sourceUpdatedAt": "2026-12-09T23:45:37.107781+00:00",
+  "updatedAt": "2026-12-11T02:07:34.660499+00:00",
+  "sourceUpdatedAt": "2026-12-11T02:07:34.660499+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
@@ -58,8 +58,8 @@
       "name": "Jaylin Williams",
       "status": "Out",
       "detail": "Spasms",
-      "comment": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
-      "returnDate": "2026-12-10"
+      "comment": "Williams (back) has been ruled out for Thursday's game against the Suns.",
+      "returnDate": "2026-12-13"
     },
     {
       "name": "Jalen Williams",
