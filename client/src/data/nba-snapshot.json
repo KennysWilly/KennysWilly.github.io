@@ -1,11 +1,11 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-11T02:07:34.660499+00:00",
-  "sourceUpdatedAt": "2026-12-11T02:07:34.660499+00:00",
+  "updatedAt": "2026-12-12T01:58:30.166894+00:00",
+  "sourceUpdatedAt": "2026-12-12T01:58:30.166894+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
-    "record": "11-12",
+    "record": "12-12",
     "standing": "10th in Western Conference Division",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
   },
@@ -14,41 +14,41 @@
     "seasonStats": [
       {
         "label": "PTS",
-        "value": "31.6"
+        "value": "31.3"
       },
       {
         "label": "REB",
-        "value": "4.1"
+        "value": "4.3"
       },
       {
         "label": "AST",
-        "value": "5.4"
+        "value": "5.3"
       },
       {
         "label": "FG%",
-        "value": "47.3"
+        "value": "46.7"
       }
     ],
     "lastGame": {
-      "opponent": "Los Angeles Lakers",
-      "result": "L 117-113",
-      "date": "Dec 7, 2026",
+      "opponent": "Phoenix Suns",
+      "result": "W 123-104",
+      "date": "Dec 11, 2026",
       "stats": [
         {
           "label": "PTS",
-          "value": "23"
+          "value": "25"
         },
         {
           "label": "REB",
-          "value": "5"
+          "value": "9"
         },
         {
           "label": "AST",
-          "value": "13"
+          "value": "2"
         },
         {
           "label": "MIN",
-          "value": "38"
+          "value": "33"
         }
       ]
     }
@@ -95,61 +95,61 @@
       "rank": 1,
       "name": "Victor Wembanyama",
       "team": "SAS",
-      "detail": "31 PPG, 12.5 RPG, 3.8 BPG"
+      "detail": "31.6 ppg, 12.3 rpg, 3.7 bpg"
     },
     {
       "rank": 2,
       "name": "Luka Dončić",
       "team": "LAL",
-      "detail": "36.3 PPG, 6.6 RPG, 7.9 APG"
+      "detail": "35.9 ppg, 6.8 rpg, 7.9 apg"
     },
     {
       "rank": 3,
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
-      "detail": "28.5 PPG, 12.9 RPG, 5.1 APG"
+      "detail": "28.1 ppg, 12.4 rpg, 5.1 apg"
     },
     {
       "rank": 4,
       "name": "Alperen Sengun",
       "team": "HOU",
-      "detail": "22 PPG, 8.9 RPG, 7.2 APG"
+      "detail": "22.6 ppg, 9.1 rpg, 7.4 apg"
     },
     {
       "rank": 5,
-      "name": "Nikola Jokić",
-      "team": "DEN",
-      "detail": "24.1 PPG, 11.2 RPG, 8.9 APG"
+      "name": "Jayson Tatum",
+      "team": "BOS",
+      "detail": "26.3 ppg, 7.2 rpg, 6.7 apg"
     },
     {
       "rank": 6,
-      "name": "Karl-Anthony Towns",
-      "team": "NYK",
-      "detail": "21.5 PPG, 13.3 RPG, 4.3 APG"
+      "name": "Nikola Jokić",
+      "team": "DEN",
+      "detail": "24 ppg, 10.9 rpg, 8.9 apg"
     },
     {
       "rank": 7,
       "name": "Cooper Flagg",
       "team": "DAL",
-      "detail": "24.6 PPG, 6.5 RPG, 6.9 APG"
+      "detail": "25.2 ppg, 6.5 rpg, 7 apg"
     },
     {
       "rank": 8,
-      "name": "Jayson Tatum",
-      "team": "BOS",
-      "detail": "26 PPG, 7.2 RPG, 6.9 APG"
+      "name": "Deni Avdija",
+      "team": "POR",
+      "detail": "24 ppg, 7.3 rpg, 6 apg"
     },
     {
       "rank": 9,
-      "name": "Tyrese Maxey",
-      "team": "PHI",
-      "detail": "25.1 PPG, 3.4 RPG, 5.7 APG"
+      "name": "Karl-Anthony Towns",
+      "team": "NYK",
+      "detail": "22 ppg, 13.1 rpg, 4.3 apg"
     },
     {
       "rank": 10,
-      "name": "Deni Avdija",
-      "team": "POR",
-      "detail": "23.7 PPG, 7.1 RPG, 5.9 APG"
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "detail": "29 ppg, 6.6 rpg, 5.6 apg"
     }
   ],
   "powerRankings": [
@@ -338,7 +338,7 @@
     "team": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/25",
     "shai": "https://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander",
     "injuries": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-    "mvp": "https://www.nba.com/news/kia-mvp-ladder-dec-4-2026",
+    "mvp": "https://www.nba.com/news/kia-mvp-ladder-dec-11-2026",
     "power": "https://www.nba.com/news/power-rankings-2026-27-week-8"
   },
   "message": "GOAT WATCH snapshot refreshed daily from ESPN and NBA.com; live browser feeds may refresh more often."
