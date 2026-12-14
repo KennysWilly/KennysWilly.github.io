@@ -1,11 +1,11 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-13T00:42:14.605782+00:00",
-  "sourceUpdatedAt": "2026-12-13T00:42:14.605782+00:00",
+  "updatedAt": "2026-12-14T00:16:30.052586+00:00",
+  "sourceUpdatedAt": "2026-12-14T00:16:30.052586+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
-    "record": "12-12",
+    "record": "13-12",
     "standing": "10th in Western Conference Division",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
   },
@@ -30,30 +30,37 @@
       }
     ],
     "lastGame": {
-      "opponent": "Phoenix Suns",
-      "result": "W 123-104",
-      "date": "Dec 11, 2026",
+      "opponent": "Toronto Raptors",
+      "result": "W 116-110",
+      "date": "Dec 13, 2026",
       "stats": [
         {
           "label": "PTS",
-          "value": "25"
+          "value": "32"
         },
         {
           "label": "REB",
-          "value": "9"
+          "value": "1"
         },
         {
           "label": "AST",
-          "value": "2"
+          "value": "4"
         },
         {
           "label": "MIN",
-          "value": "33"
+          "value": "36"
         }
       ]
     }
   },
   "injuries": [
+    {
+      "name": "Isaiah Hartenstein",
+      "status": "Out",
+      "detail": "Spasms",
+      "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
+      "returnDate": "2026-12-16"
+    },
     {
       "name": "Jalen Williams",
       "status": "Out",
