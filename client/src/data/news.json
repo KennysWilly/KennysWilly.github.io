@@ -1,35 +1,42 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-14T03:20:38.176227+00:00",
+  "updatedAt": "2026-12-15T00:40:01.206723+00:00",
   "refreshWindow": "12h",
   "items": [
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "Asia stocks bounce, eyes on central banks and Nvidia - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 00:53:22 GMT"
+      "title": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 22:04:04 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 02:16:45 GMT"
+      "title": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV09kb0dvR2lBQ24ySUYyS09abXE0cjhSOUlMV3BhamxsbG81X3NsSmxCYmV2VElYa21UOWxwdHhOaFBBWlFUbjhtaWQ0Um5KU05PcVVtcHEwejVXczZmeFJTc0JkLVZaUWV0OVVTTklUdVAyWEFuSFAtLVh3ME0zUV9yanQyYmRicVJFMVpJTVV2TFRVNmxNR1R4a2RUaTdXZjd3QnlrOC13a2ZVT28tdnF2bHEtLXRGVVlFaUVqVEE?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 22:26:34 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "China's Xi meets EU's Costa and von der Leyen in Miami - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
-      "publishedAt": "Sun, 13 Dec 2026 23:57:43 GMT"
+      "title": "US and India sign trade deal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 22:44:15 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "Ex-Bahamian police chief to be arraigned on money laundering and drug charges - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExXU3RHN2ZoLWdIblFTcjBNU2lQdlE0LUFQSTJVU3RvNG4zXzRaazJfazRZQ1A3NXpVRkd5Sld3S1I1RUhzXzl1TUIydm8yOFBwS09IaFFobDBtY2R4VlYzX3VLMzJ5bHctbUxyc0RvNl9UREREdFlFbzdIQkJJeUk2TWVseTgySHJYU2VsSWQ3TjVpMmlBMC11NHFBZHFtRzU4QnhXRFBwZTVwOTBLQXlFRUNhd0V1T0Z1U01McHdYZHRJMTY1RHVwYw?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 01:17:42 GMT"
+      "title": "US judge dismisses Trump DOJ's latest prosecution of ex-FBI chief Comey - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa0RPV1VEYmZLeUZWZk5SQnRkeTlGa3ZxMC1QcWlnelByMGpudE5FWU5JeGhiOTNKX3l5UHZ5QmswaWV0dnphVzBES3BpRTdJTXQ0X2N5aDRVUGtOMXlsUFVCTkxJeV83dkJhU2xDMmoxWHJXM3VMa25LWTR1TU81MnJlT012Y1MyaHlTT1ZPMjNFSE5CRHBUSF9NV3pDVzJIQjFZTEJkZjBOMmxnY3c?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 22:11:45 GMT"
+    },
+    {
+      "section": "U.S. CULTURE",
+      "source": "Reuters",
+      "title": "AI could force filmmakers toward more personal storytelling, says 'Paper Tiger' director James Gray - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2NuSWxOekNnYmloWnNLT3Q3RVhYek9vRnVZc2gxOWNhR1FlN0NBUEJfeEhfbEJibFVhbzAzd0E1Y1czdi1RUkJ3ZWtGM2ZrZGZXV0gyTGJzMVNJOGpzbVktbDY0S0FPVUtadFRqZ3lIN0RUN2Z4clh1NjBHWE43TXRrTEJMUlR6QTBRWUp2RkZiLVR3THJKbDdsQUZIUE9XaXpvYkZ4MDlTUFhoZjFLRDdGMFJtZmpFVkFhbmMydw?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 21:30:09 GMT"
     }
   ],
   "message": "Headlines are refreshed by GitHub Actions several times per day from source-linked public RSS results."
