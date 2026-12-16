@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from html import unescape
 from pathlib import Path
 from typing import Any
+from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "client/src/data/nba-snapshot.json"
@@ -20,6 +21,8 @@ GAMELOG_URL = f"{SHAI_URL}/gamelog"
 INJURIES_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
 MVP_CATEGORY_URL = "https://www.nba.com/news/category/kia-race-to-the-mvp-ladder"
 POWER_CATEGORY_URL = "https://www.nba.com/news/category/power-rankings"
+YOUTUBE_FEED_URL = "https://www.youtube.com/feeds/videos.xml?channel_id=UCrk3hPLM7Po9C6qheU-591w"
+YOUTUBE_NS = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
 
 def fetch(url: str) -> bytes:
@@ -30,6 +33,23 @@ def fetch(url: str) -> bytes:
 
 def fetch_json(url: str) -> Any:
     return json.loads(fetch(url))
+
+
+def latest_highlight(previous_id: str) -> tuple[str, str | None]:
+    try:
+        root = ElementTree.fromstring(fetch(YOUTUBE_FEED_URL))
+        entries = root.findall("atom:entry", YOUTUBE_NS)
+        candidates: list[str] = []
+        for entry in entries:
+            title = (entry.findtext("atom:title", default="", namespaces=YOUTUBE_NS) or "").lower()
+            video_id = (entry.findtext("yt:videoId", default="", namespaces=YOUTUBE_NS) or "").strip()
+            if re.fullmatch(r"[\w-]{11}", video_id) and re.search(r"shai|thunder|okc|nba|gilgeous", title):
+                candidates.append(video_id)
+        if candidates:
+            return candidates[0], None
+        return previous_id, "no Shai/Thunder-related YouTube highlight was found"
+    except Exception as error:
+        return previous_id, f"YouTube highlight: {error}"
 
 
 def source_links(category_url: str, slug_hint: str) -> list[str]:
@@ -218,6 +238,9 @@ def main() -> int:
     except Exception as error:
         errors.append(f"ESPN: {error}")
         team, shai, injuries = previous.get("team", {}), previous.get("shai", {}), previous.get("injuries", [])
+    highlight_video_id, highlight_error = latest_highlight(previous.get("highlightVideoId", "I2z9s3ptGtg"))
+    if highlight_error:
+        errors.append(highlight_error)
     if not team or not shai or not mvp or not power:
         print("The refresh did not produce a complete snapshot; preserving the previous file.", file=sys.stderr)
         return 1
@@ -230,6 +253,7 @@ def main() -> int:
         "injuries": injuries,
         "mvpLadder": mvp,
         "powerRankings": power,
+        "highlightVideoId": highlight_video_id,
         "sources": {"team": TEAM_URL, "shai": "https://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander", "injuries": INJURIES_URL, "mvp": mvp_url, "power": power_url},
         "message": "GOAT WATCH snapshot refreshed daily from ESPN and NBA.com; live browser feeds may refresh more often." if not errors else "GOAT WATCH refreshed with the latest available provider data; any temporarily empty feed kept its last valid snapshot.",
     }

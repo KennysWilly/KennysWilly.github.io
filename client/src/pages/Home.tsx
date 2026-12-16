@@ -17,12 +17,20 @@ export default function Home() {
   const listeningSeed = music.data?.nowPlaying?.name ?? activity.data?.spotify?.name ?? "kennyswilly";
   const listeningHue = [...listeningSeed].reduce((sum, character) => sum + character.charCodeAt(0), 0) % 360;
   useEffect(() => {
-    const updateScroll = () => setScrollProgress(Math.min(1, window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight)));
+    let frame = 0;
+    const updateScroll = () => {
+      if (frame) return;
+      frame = window.requestAnimationFrame(() => {
+        setScrollProgress(Math.min(1, window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight)));
+        frame = 0;
+      });
+    };
     updateScroll();
     window.addEventListener("scroll", updateScroll, { passive: true });
-    return () => window.removeEventListener("scroll", updateScroll);
+    return () => { window.removeEventListener("scroll", updateScroll); if (frame) window.cancelAnimationFrame(frame); };
   }, []);
   useEffect(() => {
+    if (window.matchMedia("(pointer: coarse)").matches) return;
     const root = document.querySelector<HTMLElement>(".site");
     if (!root) return;
     const selector = ".brutal-button,.header-cta,.top-hotlinks a,.text-link,.network-link,.platform-link,.form-dock-tabs button,.market-tabs button,.beyond-stream-tabs button,.social-card,.clip-card,.twitch-panel,.form-dock,.markets-panel,.nba-panel,.playlist-card,.listening-card,.youtube-featured,.shorts-archive-copy,.shorts-archive-link";

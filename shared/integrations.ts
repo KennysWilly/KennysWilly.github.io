@@ -130,6 +130,7 @@ export interface NBAResponse {
   injuries: NBAInjury[];
   mvpLadder: NBAListEntry[];
   powerRankings: NBAListEntry[];
+  highlightVideoId?: string;
   sources: { team: string; shai: string; injuries: string; mvp: string; power: string };
   message?: string;
 }

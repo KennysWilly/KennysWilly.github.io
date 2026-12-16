@@ -1382,3 +1382,21 @@ main > .ticker + .twitch-section { border-top:0; }
   .masthead-slogan { max-width:330px; }
   .masthead-actions { order:4; }
 }
+
+/* IOS PERFORMANCE PASS — preserve the desktop cinema field, but keep compact screens light. */
+@media (max-width:700px), (pointer:coarse) {
+  .full-page-media-wall .media-mosaic-scatter,
+  .full-page-media-wall .wall-cinema-light,
+  .full-page-media-wall .wall-illustration,
+  .full-page-media-wall .wall-grain { animation:none !important; }
+  .full-page-media-wall .media-mosaic-scatter { will-change:auto; }
+  .full-page-media-wall .media-mosaic-scatter:nth-child(7n),
+  .full-page-media-wall .media-mosaic-scatter:nth-child(11n) { mix-blend-mode:normal; }
+  .full-page-media-wall .wall-cinema-light { opacity:.45; }
+  main > .section:not(.twitch-section) { content-visibility:auto; contain-intrinsic-size:720px; }
+  .clip-card img, .social-card img, .nba-record-line img { content-visibility:auto; }
+}
+@media (max-width:700px) {
+  .full-page-media-wall { opacity:.82; }
+  .full-page-media-wall .media-mosaic { filter:saturate(.82) contrast(1.03); }
+}
