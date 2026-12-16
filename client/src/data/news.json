@@ -1,42 +1,35 @@
 {
-  "status": "connected",
-  "updatedAt": "2026-12-15T00:40:01.206723+00:00",
+  "status": "partial",
+  "updatedAt": "2026-12-16T01:56:10.620547+00:00",
   "refreshWindow": "12h",
   "items": [
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 22:04:04 GMT"
+      "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 01:35:37 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV09kb0dvR2lBQ24ySUYyS09abXE0cjhSOUlMV3BhamxsbG81X3NsSmxCYmV2VElYa21UOWxwdHhOaFBBWlFUbjhtaWQ0Um5KU05PcVVtcHEwejVXczZmeFJTc0JkLVZaUWV0OVVTTklUdVAyWEFuSFAtLVh3ME0zUV9yanQyYmRicVJFMVpJTVV2TFRVNmxNR1R4a2RUaTdXZjd3QnlrOC13a2ZVT28tdnF2bHEtLXRGVVlFaUVqVEE?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 22:26:34 GMT"
+      "title": "Trump says he spoke to China's Xi about Nvidia's Huang - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXBsSnZveWZtOFk3NzFlQ1NHbkFKWElER2VIZHE0MXgtRC01ZGtiaVdOLUc5NUZvTENiWTlSdDM0T2FlbklxTTNyaVpLbEhFSjk4VU40OXZoVnZsV0FqXzJrZjJnVmxIN1B1czVhUk9oV2dRSU9vRWhiT2ZnZVFOSE9Ha0VuVjN5ekdUOUNoT2NkNllzbm9RR2JsXzZzUQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 23:47:07 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "US and India sign trade deal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 22:44:15 GMT"
+      "title": "Rubio defends Russia engagement after photos show chat with Lavrov - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVhMeGpsWXdCdkNUSFdzZnBITkRfeVFUbWpUeF9lb0tLQ2huMmVGOUZtQ2xGRWRiZ2FleUNhTTNpNVBIWlJsdTFkV3BqeEY0TlVJZmltOEhrZHV0Qld4d3NXSmlMaUMwaV9FcTN1UzZwN1FHelFfb3VvdWR3bG5UR3lfNjlDd0JRck1lQ05vUkVqZjdwMURXcVIyNHBDWTlhOXljNkw3eTVZNlVu?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 21:50:19 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "US judge dismisses Trump DOJ's latest prosecution of ex-FBI chief Comey - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa0RPV1VEYmZLeUZWZk5SQnRkeTlGa3ZxMC1QcWlnelByMGpudE5FWU5JeGhiOTNKX3l5UHZ5QmswaWV0dnphVzBES3BpRTdJTXQ0X2N5aDRVUGtOMXlsUFVCTkxJeV83dkJhU2xDMmoxWHJXM3VMa25LWTR1TU81MnJlT012Y1MyaHlTT1ZPMjNFSE5CRHBUSF9NV3pDVzJIQjFZTEJkZjBOMmxnY3c?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 22:11:45 GMT"
-    },
-    {
-      "section": "U.S. CULTURE",
-      "source": "Reuters",
-      "title": "AI could force filmmakers toward more personal storytelling, says 'Paper Tiger' director James Gray - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2NuSWxOekNnYmloWnNLT3Q3RVhYek9vRnVZc2gxOWNhR1FlN0NBUEJfeEhfbEJibFVhbzAzd0E1Y1czdi1RUkJ3ZWtGM2ZrZGZXV0gyTGJzMVNJOGpzbVktbDY0S0FPVUtadFRqZ3lIN0RUN2Z4clh1NjBHWE43TXRrTEJMUlR6QTBRWUp2RkZiLVR3THJKbDdsQUZIUE9XaXpvYkZ4MDlTUFhoZjFLRDdGMFJtZmpFVkFhbmMydw?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 21:30:09 GMT"
+      "title": "G20 leaders chart different course from Trump on key issues - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkhsNFNYdE1VVG8tdTZJTFBjM09DNXJXd1RLNWZlMW15LXlDMVQwTnRsS19WMm1Rdl9TT0JvSGpncGYtQlNCVWhKX3p2UDFGblpBdU5fVUJOUTJQaTdneEhPci1IdTZnR09IVjNxaFhRaEV4ZUJseXVzNVBsRkNSX3hSX3NuQk5pNlZIUGFEYmZtUDJiWEdZTU5Ha0p0aWtV?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 23:17:25 GMT"
     }
   ],
   "message": "Headlines are refreshed by GitHub Actions several times per day from source-linked public RSS results."
