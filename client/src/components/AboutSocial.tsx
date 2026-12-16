@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Heart, Instagram, Radio, Twitch, Youtube } from "lucide-react";
 import { socials } from "@/data/content";
 import { useTwitchStatus } from "@/hooks/usePublicData";
@@ -25,17 +25,44 @@ export function TwitchSection() {
   const connected = status?.status === "connected";
   const live = connected && status.live;
   const trailerRef = useRef<HTMLVideoElement>(null);
+  const playerTimeoutRef = useRef<number | null>(null);
   const [trailerStarted, setTrailerStarted] = useState(false);
-  const twitchParent = typeof window === "undefined" ? "localhost" : window.location.hostname;
-  const playerUrl = `https://player.twitch.tv/?channel=kennyswillyy&parent=${encodeURIComponent(twitchParent)}`;
+  const [streamPlayerFailed, setStreamPlayerFailed] = useState(false);
+  const twitchParent = typeof window === "undefined" ? "localhost" : window.location.hostname || "localhost";
+  const playerUrl = `https://player.twitch.tv/?channel=kennyswillyy&parent=${encodeURIComponent(twitchParent)}&autoplay=true&muted=true`;
+
+  useEffect(() => {
+    if (playerTimeoutRef.current !== null) window.clearTimeout(playerTimeoutRef.current);
+    setStreamPlayerFailed(false);
+    if (!live) return;
+    playerTimeoutRef.current = window.setTimeout(() => setStreamPlayerFailed(true), 9000);
+    return () => {
+      if (playerTimeoutRef.current !== null) window.clearTimeout(playerTimeoutRef.current);
+    };
+  }, [live, playerUrl]);
+
+  const markStreamPlayerReady = () => {
+    if (playerTimeoutRef.current !== null) window.clearTimeout(playerTimeoutRef.current);
+    setStreamPlayerFailed(false);
+  };
+
+  const turnTrailerSoundOn = () => {
+    const trailer = trailerRef.current;
+    if (!trailer) return;
+    trailer.muted = false;
+    trailer.volume = 1;
+    setTrailerStarted(true);
+    void trailer.play();
+  };
+
+  const showTrailer = !live || streamPlayerFailed;
   return <section className="section twitch-section" id="twitch" aria-labelledby="twitch-title">
     <div className={`twitch-panel ${live ? "is-live" : ""}`}>
       <div className="twitch-copy"><div className="eyebrow"><Twitch size={15} /> 01 / THE MAIN STAGE <span className="console-slash">///</span> FIRST STOP</div><h2 id="twitch-title">WHERE THE<br />MAGIC HAPPENS<span className="orange-text">.</span></h2><p>{live ? status.title || "KennysWilly is live on Twitch." : "KennysWilly is not live right now."}</p><a className={`brutal-button purple ${live ? "twitch-watch-live" : ""}`} href="https://www.twitch.tv/kennyswillyy" target="_blank" rel="noopener noreferrer">{live ? "WATCH LIVE NOW" : "OPEN CHANNEL TRAILER"} <ArrowUpRight size={18} /></a></div>
-      <div className="twitch-console"><div className="twitch-console-top"><span className={`twitch-live-badge ${live ? "is-live" : ""}`}><Radio size={17} /> {query.isLoading ? "CHECKING STATUS" : live ? "LIVE NOW" : "NOT LIVE"}</span><span className="console-code">KW—01 / {live ? "ON AIR" : "STANDBY"}</span></div><div className={`twitch-player-stage ${live ? "is-live" : "is-offline"}`}>{live ? <iframe loading="lazy" className="twitch-live-player" title="KennysWilly live on Twitch" src={playerUrl} allowFullScreen /> : connected ? <div className="trailer-shell"><video ref={trailerRef} className="twitch-live-player twitch-trailer-video" title="KennysWilly channel trailer" controls={trailerStarted} playsInline preload="none" onPlay={() => setTrailerStarted(true)}><source src="/twitch-trailer.mp4" type="video/mp4" />Your browser does not support the channel trailer video.</video>{!trailerStarted && <button className="trailer-play" type="button" onClick={() => void trailerRef.current?.play()} aria-label="Play channel trailer"><span>PLAY</span></button>}</div> : <iframe loading="lazy" className="twitch-live-player" title="KennysWilly Twitch channel player" src={playerUrl} allowFullScreen />}</div><div className="twitch-channel-line"><span>@kennyswillyy</span><span>{live ? "TRANSMITTING" : "NOT LIVE"}</span></div><p className="twitch-note">{live ? "Live on Twitch now. Open the channel for full chat and controls." : status?.message ?? "KennysWilly is not live right now. Press play when you want the trailer."}</p><div className="twitch-network-links"><a className="text-link twitch-primary-link" href="https://www.twitch.tv/kennyswillyy" target="_blank" rel="noopener noreferrer"><Twitch size={15} /> {live ? "OPEN THE LIVE CHANNEL" : "OPEN TWITCH CHANNEL"} <ArrowUpRight size={17} /></a><a className="network-link" href="https://youtube.com/@kennyswillyy" target="_blank" rel="noopener noreferrer"><Youtube size={15} /> YOUTUBE</a><a className="network-link" href="https://kick.com/kennyswilly" target="_blank" rel="noopener noreferrer">KICK <ArrowUpRight size={14} /></a></div></div>
+      <div className="twitch-console"><div className="twitch-console-top"><span className={`twitch-live-badge ${live ? "is-live" : ""}`}><Radio size={17} /> {query.isLoading ? "CHECKING STATUS" : live ? "LIVE NOW" : "NOT LIVE"}</span><span className="console-code">KW—01 / {live ? "ON AIR" : "STANDBY"}</span></div><div className={`twitch-player-stage ${live ? "is-live" : "is-offline"}`}>{showTrailer ? <div className="trailer-shell"><video ref={trailerRef} className="twitch-live-player twitch-trailer-video" title="KennysWilly channel trailer" autoPlay muted loop playsInline controls={trailerStarted} preload="auto" onPlay={() => setTrailerStarted(true)}><source src="/twitch-trailer.mp4" type="video/mp4" />Your browser does not support the channel trailer video.</video>{!trailerStarted && <button className="trailer-play" type="button" onClick={() => void trailerRef.current?.play()} aria-label="Play channel trailer"><span>PLAY</span></button>}{trailerStarted && <button className="trailer-sound" type="button" onClick={turnTrailerSoundOn} aria-label="Turn on channel trailer sound"><span>SOUND ON</span></button>}</div> : <iframe loading="eager" className="twitch-live-player" title="KennysWilly live on Twitch" src={playerUrl} allow="autoplay; fullscreen; picture-in-picture" allowFullScreen onLoad={markStreamPlayerReady} onError={() => setStreamPlayerFailed(true)} />}</div><div className="twitch-channel-line"><span>@kennyswillyy</span><span>{live ? "TRANSMITTING" : "NOT LIVE"}</span></div><p className="twitch-note">{live ? (streamPlayerFailed ? "The live player could not load here. Playing the channel trailer instead." : "Live on Twitch now. Open the channel for full chat and controls.") : status?.message ?? "KennysWilly is not live right now. The trailer is ready below."}</p><div className="twitch-network-links"><a className="text-link twitch-primary-link" href="https://www.twitch.tv/kennyswillyy" target="_blank" rel="noopener noreferrer"><Twitch size={15} /> {live ? "OPEN THE LIVE CHANNEL" : "OPEN TWITCH CHANNEL"} <ArrowUpRight size={17} /></a><a className="network-link" href="https://youtube.com/@kennyswillyy" target="_blank" rel="noopener noreferrer"><Youtube size={15} /> YOUTUBE</a><a className="network-link" href="https://kick.com/kennyswilly" target="_blank" rel="noopener noreferrer">KICK <ArrowUpRight size={14} /></a></div></div>
     </div>
   </section>;
 }
-
 export function StreamForms() {
   const forms = [
     { id: "kenfessions", label: "KENFESSIONS", eyebrow: "KENNYSWILLY KENFESSIONS", url: "https://app.youform.com/forms/bcyxlxpr" },
