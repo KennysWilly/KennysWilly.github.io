@@ -1,12 +1,12 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-16T19:12:49.654745+00:00",
-  "sourceUpdatedAt": "2026-12-16T19:12:49.654745+00:00",
+  "updatedAt": "2026-12-17T15:27:59.711872+00:00",
+  "sourceUpdatedAt": "2026-12-17T15:27:59.711872+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
-    "record": "13-12",
-    "standing": "10th in Western Conference Division",
+    "record": "14-12",
+    "standing": "9th in Western Conference Division",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
   },
   "shai": {
@@ -14,7 +14,7 @@
     "seasonStats": [
       {
         "label": "PTS",
-        "value": "31.3"
+        "value": "31.2"
       },
       {
         "label": "REB",
@@ -26,29 +26,29 @@
       },
       {
         "label": "FG%",
-        "value": "47.4"
+        "value": "46.9"
       }
     ],
     "lastGame": {
-      "opponent": "Toronto Raptors",
-      "result": "W 116-110",
-      "date": "Dec 13, 2026",
+      "opponent": "Sacramento Kings",
+      "result": "W 113-102",
+      "date": "Dec 17, 2026",
       "stats": [
         {
           "label": "PTS",
-          "value": "32"
+          "value": "27"
         },
         {
           "label": "REB",
-          "value": "1"
+          "value": "5"
         },
         {
           "label": "AST",
-          "value": "4"
+          "value": "5"
         },
         {
           "label": "MIN",
-          "value": "36"
+          "value": "30"
         }
       ]
     }
@@ -58,8 +58,15 @@
       "name": "Isaiah Hartenstein",
       "status": "Day-To-Day",
       "detail": "Spasms",
-      "comment": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
-      "returnDate": "2026-12-16"
+      "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
+      "returnDate": "2026-12-18"
+    },
+    {
+      "name": "Alex Caruso",
+      "status": "Day-To-Day",
+      "detail": "Ankle",
+      "comment": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
+      "returnDate": "2026-12-18"
     },
     {
       "name": "Jalen Williams",
