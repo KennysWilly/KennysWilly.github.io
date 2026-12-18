@@ -1,7 +1,7 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-17T15:27:59.711872+00:00",
-  "sourceUpdatedAt": "2026-12-17T15:27:59.711872+00:00",
+  "updatedAt": "2026-12-18T15:28:01.027545+00:00",
+  "sourceUpdatedAt": "2026-12-18T15:28:01.027545+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
@@ -55,18 +55,11 @@
   },
   "injuries": [
     {
-      "name": "Isaiah Hartenstein",
-      "status": "Day-To-Day",
-      "detail": "Spasms",
-      "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
-      "returnDate": "2026-12-18"
-    },
-    {
       "name": "Alex Caruso",
-      "status": "Day-To-Day",
-      "detail": "Ankle",
-      "comment": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
-      "returnDate": "2026-12-18"
+      "status": "Out",
+      "detail": "Sprain",
+      "comment": "Caruso (ankle) won't play in Friday's game against the Hornets.",
+      "returnDate": "2026-12-20"
     },
     {
       "name": "Jalen Williams",
