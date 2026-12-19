@@ -1,35 +1,42 @@
 {
-  "status": "partial",
-  "updatedAt": "2026-12-19T11:32:01.051260+00:00",
+  "status": "connected",
+  "updatedAt": "2026-12-19T16:34:07.393289+00:00",
   "refreshWindow": "12h",
   "items": [
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "India watchdog proposes social media curbs, not ban, for children - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
-      "publishedAt": "Sat, 19 Dec 2026 08:27:52 GMT"
+      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 13:12:12 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-      "publishedAt": "Sat, 19 Dec 2026 02:34:43 GMT"
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 13:40:09 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "Russia accuses Ukraine of Black Sea escalation - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
-      "publishedAt": "Sat, 19 Dec 2026 00:33:43 GMT"
+      "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 14:17:35 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
-      "publishedAt": "Sat, 19 Dec 2026 00:34:13 GMT"
+      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 15:26:28 GMT"
+    },
+    {
+      "section": "U.S. CULTURE",
+      "source": "Reuters",
+      "title": "Luciana Savignano on finding poetry in movement - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOFVNaWk1dXY4ZF9nTThSRDdZSW9UWkhFN1NpQWZsZkF4NFV0MFBic2stcXhMT0QwajJBNEJJMks1QXNxZWpHaHhUYzd2Y0lTcmFmMXgwSmE2c0tWYkFTWmxOTlZJTXZJdEM1ZkxMMFlBYmNpOGMybkpKYlQwcWhJY0F6c1VQQUpOMlZ2R29xMXctNEFfeWtka0hueHA4Si1aQkh4OG1R?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 11:00:00 GMT"
     }
   ],
   "message": "Headlines are refreshed by GitHub Actions several times per day from source-linked public RSS results."
