@@ -1,35 +1,35 @@
 {
-  "status": "connected",
-  "updatedAt": "2026-12-19T03:58:56.094160+00:00",
+  "status": "partial",
+  "updatedAt": "2026-12-19T11:32:01.051260+00:00",
   "refreshWindow": "12h",
   "items": [
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 23:39:41 GMT"
+      "title": "India watchdog proposes social media curbs, not ban, for children - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 08:27:52 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "Trump threatens to pull troops from South Korea unless Seoul pays more - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 23:14:52 GMT"
+      "title": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 02:34:43 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "Nvidia board consulted US national security officials before Huang's return - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 23:27:40 GMT"
+      "title": "Russia accuses Ukraine of Black Sea escalation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 00:33:43 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "Trump says a meeting with North Korean leader will be arranged next year - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 22:40:24 GMT"
+      "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 00:34:13 GMT"
     }
   ],
   "message": "Headlines are refreshed by GitHub Actions several times per day from source-linked public RSS results."
