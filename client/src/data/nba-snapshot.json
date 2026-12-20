@@ -1,7 +1,7 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-19T14:46:50.954742+00:00",
-  "sourceUpdatedAt": "2026-12-19T14:46:50.954742+00:00",
+  "updatedAt": "2026-12-20T14:56:25.837977+00:00",
+  "sourceUpdatedAt": "2026-12-20T14:56:25.837977+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
@@ -56,24 +56,24 @@
   "injuries": [
     {
       "name": "Alex Caruso",
-      "status": "Day-To-Day",
+      "status": "Out",
       "detail": "Sprain",
-      "comment": "Caruso (ankle) won't play in Friday's game against the Hornets.",
-      "returnDate": "2026-12-20"
+      "comment": "Caruso (ankle) is out for Sunday's game in Atlanta.",
+      "returnDate": "2026-12-22"
     },
     {
       "name": "Jaylin Williams",
       "status": "Day-To-Day",
-      "detail": "Back",
-      "comment": "Williams exited Friday's 121-109 loss to the Hornets in the third quarter due to an apparent back injury and didn't return, finishing with three points (1-5 FG, 1-4 3Pt), five rebounds and an assist across 16 minutes.",
+      "detail": "Spasms",
+      "comment": "Williams (back) is listed as questionable for Sunday's game against the Hawks.",
       "returnDate": "2026-12-20"
     },
     {
       "name": "Ajay Mitchell",
-      "status": "Day-To-Day",
+      "status": "Out",
       "detail": "Knee",
-      "comment": "Mitchell exited Friday's 121-109 loss to the Hornets in the second quarter and did not return due to an apparent left knee injury, finishing with 12 points (5-7 FG, 1-3 3Pt, 1-2 FT), four assists, two rebounds and one steal across 15 minutes.",
-      "returnDate": "2026-12-20"
+      "comment": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",
+      "returnDate": "2027-10-01"
     },
     {
       "name": "Jalen Williams",
