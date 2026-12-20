@@ -1,8 +1,15 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-20T16:52:42.051619+00:00",
+  "updatedAt": "2026-12-20T21:08:16.495583+00:00",
   "refreshWindow": "12h",
   "items": [
+    {
+      "section": "INTERNATIONAL",
+      "source": "Reuters",
+      "title": "Pakistan says four nationals killed in Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+      "publishedAt": "Sun, 20 Dec 2026 15:47:30 GMT"
+    },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
@@ -25,11 +32,11 @@
       "publishedAt": "Sun, 20 Dec 2026 16:08:03 GMT"
     },
     {
-      "section": "INTERNATIONAL",
+      "section": "U.S. CULTURE",
       "source": "Reuters",
-      "title": "Trump says report on election fraud, foreign interference submitted on time - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzNyeWFQd0RZV0h2d0xFSkEyc2dIYVU5Q1hBQTBydGFZcWdiYzNsSWR4RF9SZFFJWTdWSlB3MmRmUDBLc09sM0xHY1FKTGJvOU5Eci1qR0VHOFFKYjdFYXY2R3JjaUZ2NVJQUWRxZ1l3eEtnaTd2SXNDdDFJaWh6M1Zja1VXREExZ2hWRnNjZFQ4REtucmpjZTR0d0lEaHNKQmNwd01GYjgyZ0Uxc2Z2ZjFqbw?oc=5",
-      "publishedAt": "Sun, 20 Dec 2026 12:30:18 GMT"
+      "title": "'Dunesday' movie battle sets Hollywood record - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
+      "publishedAt": "Sun, 20 Dec 2026 18:53:36 GMT"
     }
   ],
   "message": "Headlines are refreshed by GitHub Actions several times per day from source-linked public RSS results."
