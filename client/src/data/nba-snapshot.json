@@ -1,12 +1,12 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-21T18:20:09.049688+00:00",
-  "sourceUpdatedAt": "2026-12-21T18:20:09.049688+00:00",
+  "updatedAt": "2026-12-22T16:17:28.011081+00:00",
+  "sourceUpdatedAt": "2026-12-22T16:17:28.011081+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
     "record": "15-13",
-    "standing": "8th in Western Conference Division",
+    "standing": "9th in Western Conference Division",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
   },
   "shai": {
@@ -55,17 +55,17 @@
   },
   "injuries": [
     {
+      "name": "Alex Caruso",
+      "status": "Out",
+      "detail": "Sprain",
+      "comment": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
+      "returnDate": "2026-12-23"
+    },
+    {
       "name": "Jaylin Williams",
       "status": "Day-To-Day",
       "detail": "Spasms",
-      "comment": "Williams (back) is out for Sunday's game against the Hawks.",
-      "returnDate": "2026-12-22"
-    },
-    {
-      "name": "Alex Caruso",
-      "status": "Day-To-Day",
-      "detail": "Sprain",
-      "comment": "Caruso (ankle) is out for Sunday's game in Atlanta.",
+      "comment": "Williams (back) is listed as questionable for Tuesday's game against the Pistons.",
       "returnDate": "2026-12-22"
     },
     {
