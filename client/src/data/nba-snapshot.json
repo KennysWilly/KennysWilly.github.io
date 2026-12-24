@@ -1,11 +1,11 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-23T16:04:45.813845+00:00",
-  "sourceUpdatedAt": "2026-12-23T16:04:45.813845+00:00",
+  "updatedAt": "2026-12-24T15:58:55.427906+00:00",
+  "sourceUpdatedAt": "2026-12-24T15:58:55.427906+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
-    "record": "15-14",
+    "record": "16-14",
     "standing": "9th in Western Conference Division",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
   },
@@ -14,7 +14,7 @@
     "seasonStats": [
       {
         "label": "PTS",
-        "value": "30.9"
+        "value": "30.5"
       },
       {
         "label": "REB",
@@ -26,21 +26,21 @@
       },
       {
         "label": "FG%",
-        "value": "45.9"
+        "value": "45.8"
       }
     ],
     "lastGame": {
-      "opponent": "Detroit Pistons",
-      "result": "L 127-117",
-      "date": "Dec 23, 2026",
+      "opponent": "New Orleans Pelicans",
+      "result": "W 108-98",
+      "date": "Dec 24, 2026",
       "stats": [
         {
           "label": "PTS",
-          "value": "31"
+          "value": "20"
         },
         {
           "label": "REB",
-          "value": "2"
+          "value": "4"
         },
         {
           "label": "AST",
@@ -48,7 +48,7 @@
         },
         {
           "label": "MIN",
-          "value": "36"
+          "value": "35"
         }
       ]
     }
@@ -56,17 +56,17 @@
   "injuries": [
     {
       "name": "Jaylin Williams",
-      "status": "Day-To-Day",
-      "detail": "Spasms",
-      "comment": "Williams (back) is out for Tuesday's game against the Pistons.",
-      "returnDate": "2026-12-23"
+      "status": "Out",
+      "detail": "Illness",
+      "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
+      "returnDate": "2026-12-25"
     },
     {
       "name": "Alex Caruso",
       "status": "Out",
       "detail": "Sprain",
-      "comment": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
-      "returnDate": "2026-12-23"
+      "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
+      "returnDate": "2026-12-25"
     },
     {
       "name": "Ajay Mitchell",
