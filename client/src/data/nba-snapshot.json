@@ -1,7 +1,7 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-24T15:58:55.427906+00:00",
-  "sourceUpdatedAt": "2026-12-24T15:58:55.427906+00:00",
+  "updatedAt": "2026-12-25T16:03:27.130419+00:00",
+  "sourceUpdatedAt": "2026-12-25T16:03:27.130419+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
@@ -58,15 +58,8 @@
       "name": "Jaylin Williams",
       "status": "Out",
       "detail": "Illness",
-      "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
-      "returnDate": "2026-12-25"
-    },
-    {
-      "name": "Alex Caruso",
-      "status": "Out",
-      "detail": "Sprain",
-      "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-      "returnDate": "2026-12-25"
+      "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
+      "returnDate": "2026-12-27"
     },
     {
       "name": "Ajay Mitchell",
@@ -109,61 +102,61 @@
       "rank": 1,
       "name": "Victor Wembanyama",
       "team": "SAS",
-      "detail": "32.2 points, 12.5 rebounds, 3.7 blocks"
+      "detail": "31.6 points, 12.7 rebounds, 3.7 blocks"
     },
     {
       "rank": 2,
       "name": "Luka Dončić",
       "team": "LAL",
-      "detail": "36.1 points, 6.6 rebounds, 7.7 assists"
+      "detail": "36 points, 6.5 rebounds, 7.8 assists"
     },
     {
       "rank": 3,
       "name": "Giannis Antetokounmpo",
       "team": "MIA",
-      "detail": "27.2 points, 13.0 rebounds, 5.3 assists"
+      "detail": "27.4 points, 12.6 rebounds, 5.3 assists"
     },
     {
       "rank": 4,
       "name": "Jayson Tatum",
       "team": "BOS",
-      "detail": "27.1 points, 7.2 rebounds, 6.8 assists"
+      "detail": "27.7 points, 7.1 rebounds, 6.8 assists"
     },
     {
       "rank": 5,
-      "name": "Alperen Sengun",
-      "team": "HOU",
-      "detail": "22.1 points, 8.9 rebounds, 7.4 assists"
+      "name": "Cooper Flagg",
+      "team": "DAL",
+      "detail": "27.1 points, 6.9 rebounds, 7.9 assists"
     },
     {
       "rank": 6,
-      "name": "Cooper Flagg",
-      "team": "DAL",
-      "detail": "25.8 points, 6.8 rebounds, 7.7 assists"
+      "name": "Alperen Sengun",
+      "team": "HOU",
+      "detail": "22.5 points, 8.9 rebounds, 7.4 assists"
     },
     {
       "rank": 7,
       "name": "Nikola Jokić",
       "team": "DEN",
-      "detail": "24.3 points, 10.4 rebounds, 8.8 assists"
+      "detail": "23.3 points, 10 rebounds, 8.9 assists"
     },
     {
       "rank": 8,
       "name": "Stephen Curry",
       "team": "GSW",
-      "detail": "29.4 points, 3.4 rebounds, 3.8 assists"
+      "detail": "29.1 points, 3.9 rebounds, 4.1 assists"
     },
     {
       "rank": 9,
-      "name": "Scottie Barnes",
-      "team": "TOR",
-      "detail": "28.1 points, 6.8 rebounds, 5.6 assists"
+      "name": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "detail": "30.5 points, 4.1 rebounds, 5.1 assists"
     },
     {
       "rank": 10,
-      "name": "Shai Gilgeous-Alexander",
-      "team": "OKC",
-      "detail": "31.2 points, 4.2 rebounds, 5.2 assists"
+      "name": "Scottie Barnes",
+      "team": "TOR",
+      "detail": "28.1 points, 6.8 rebounds, 5.6 assists"
     }
   ],
   "powerRankings": [
@@ -353,7 +346,7 @@
     "team": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/25",
     "shai": "https://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander",
     "injuries": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-    "mvp": "https://www.nba.com/news/kia-mvp-ladder-dec-18-2026",
+    "mvp": "https://www.nba.com/news/kia-mvp-ladder-dec-24-2026",
     "power": "https://www.nba.com/news/power-rankings-2026-27-week-10"
   },
   "message": "GOAT WATCH snapshot refreshed daily from ESPN and NBA.com; live browser feeds may refresh more often."
