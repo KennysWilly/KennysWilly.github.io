@@ -1,35 +1,35 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-26T21:25:26.137161+00:00",
+  "updatedAt": "2026-12-27T04:30:25.929197+00:00",
   "refreshWindow": "12h",
   "items": [
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+      "publishedAt": "Sun, 27 Dec 2026 00:42:33 GMT"
+    },
+    {
+      "section": "INTERNATIONAL",
+      "source": "Reuters",
+      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
+      "publishedAt": "Sat, 26 Dec 2026 22:04:44 GMT"
+    },
+    {
+      "section": "INTERNATIONAL",
+      "source": "Reuters",
       "title": "Israeli military says it struck Hezbollah's chief of staff - Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-      "publishedAt": "Sat, 26 Dec 2026 20:59:51 GMT"
+      "publishedAt": "Sat, 26 Dec 2026 21:26:15 GMT"
     },
     {
       "section": "INTERNATIONAL",
       "source": "Reuters",
-      "title": "Three children, one adult killed in Florida mass stabbing - Reuters",
+      "title": "Three children, one woman stabbed to death in Florida - Reuters",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
-      "publishedAt": "Sat, 26 Dec 2026 19:11:10 GMT"
-    },
-    {
-      "section": "INTERNATIONAL",
-      "source": "Reuters",
-      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
-      "publishedAt": "Sat, 26 Dec 2026 17:16:45 GMT"
-    },
-    {
-      "section": "INTERNATIONAL",
-      "source": "Reuters",
-      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-      "publishedAt": "Sat, 26 Dec 2026 17:11:21 GMT"
+      "publishedAt": "Sun, 27 Dec 2026 01:29:46 GMT"
     }
   ],
   "message": "Headlines are refreshed by GitHub Actions several times per day from source-linked public RSS results."
