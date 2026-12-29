@@ -1,7 +1,7 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-28T19:32:29.205920+00:00",
-  "sourceUpdatedAt": "2026-12-28T19:32:29.205920+00:00",
+  "updatedAt": "2026-12-29T16:51:06.369181+00:00",
+  "sourceUpdatedAt": "2026-12-29T16:51:06.369181+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
@@ -55,32 +55,11 @@
   },
   "injuries": [
     {
-      "name": "Isaiah Hartenstein",
-      "status": "Day-To-Day",
-      "detail": "Soreness",
-      "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets.",
-      "returnDate": "2026-12-29"
-    },
-    {
-      "name": "Shai Gilgeous-Alexander",
-      "status": "Day-To-Day",
-      "detail": "Sprain",
-      "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
-      "returnDate": "2026-12-29"
-    },
-    {
-      "name": "Alex Caruso",
-      "status": "Day-To-Day",
-      "detail": "Soreness",
-      "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
-      "returnDate": "2026-12-29"
-    },
-    {
       "name": "Jaylin Williams",
       "status": "Out",
       "detail": "Illness",
-      "comment": "Williams (illness) won't play in Sunday's game against the Rockets.",
-      "returnDate": "2026-12-29"
+      "comment": "Williams (illness) is out for Tuesday's game against the Bucks.",
+      "returnDate": "2027-01-06"
     },
     {
       "name": "Ajay Mitchell",
