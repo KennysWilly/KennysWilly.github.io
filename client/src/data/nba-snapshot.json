@@ -1,7 +1,7 @@
 {
   "status": "connected",
-  "updatedAt": "2026-12-30T16:40:36.780911+00:00",
-  "sourceUpdatedAt": "2026-12-30T16:40:36.780911+00:00",
+  "updatedAt": "2026-12-31T16:51:22.523593+00:00",
+  "sourceUpdatedAt": "2026-12-31T16:51:22.523593+00:00",
   "team": {
     "name": "Oklahoma City Thunder",
     "abbreviation": "OKC",
@@ -55,11 +55,11 @@
   },
   "injuries": [
     {
-      "name": "Jaylin Williams",
+      "name": "Chet Holmgren",
       "status": "Out",
-      "detail": "Illness",
-      "comment": "Williams (illness) is out for Tuesday's game against the Bucks.",
-      "returnDate": "2027-01-06"
+      "detail": "Knee",
+      "comment": "Holmgren (knee) is out for Thursday's game against the Heat.",
+      "returnDate": "2027-01-07"
     },
     {
       "name": "Ajay Mitchell",
@@ -88,13 +88,6 @@
       "detail": "Surgery",
       "comment": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",
       "returnDate": "2027-03-02"
-    },
-    {
-      "name": "Chet Holmgren",
-      "status": "Out",
-      "detail": "Knee",
-      "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
-      "returnDate": "2027-01-02"
     }
   ],
   "mvpLadder": [
